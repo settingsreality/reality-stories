@@ -1,0 +1,1197 @@
+{
+ "total": 80.55,
+ "lines": [
+  {
+   "scene": "s1",
+   "text": "There's an eye in my kitchen window. Yellow. *Bigger than the window.*",
+   "voice": "n",
+   "start": 0.17,
+   "end": 5.16,
+   "words": [
+    {
+     "w": "There's",
+     "start": 0.17,
+     "end": 0.42
+    },
+    {
+     "w": "an",
+     "start": 0.42,
+     "end": 0.56
+    },
+    {
+     "w": "eye",
+     "start": 0.56,
+     "end": 0.94
+    },
+    {
+     "w": "in",
+     "start": 0.94,
+     "end": 1.2
+    },
+    {
+     "w": "my",
+     "start": 1.2,
+     "end": 1.4
+    },
+    {
+     "w": "kitchen",
+     "start": 1.4,
+     "end": 1.7
+    },
+    {
+     "w": "window.",
+     "start": 1.7,
+     "end": 3.02
+    },
+    {
+     "w": "Yellow.",
+     "start": 3.02,
+     "end": 3.5
+    },
+    {
+     "w": "*Bigger",
+     "start": 4.28,
+     "end": 4.54
+    },
+    {
+     "w": "than",
+     "start": 4.54,
+     "end": 4.68
+    },
+    {
+     "w": "the",
+     "start": 4.68,
+     "end": 4.82
+    },
+    {
+     "w": "window.*",
+     "start": 4.82,
+     "end": 5.14
+    }
+   ]
+  },
+  {
+   "scene": "s2",
+   "text": "Three weeks ago, I took a winter job on a sheep farm in *north Iceland.*",
+   "voice": "n",
+   "start": 6.27,
+   "end": 9.69,
+   "words": [
+    {
+     "w": "Three",
+     "start": 6.4,
+     "end": 6.46
+    },
+    {
+     "w": "weeks",
+     "start": 6.46,
+     "end": 6.66
+    },
+    {
+     "w": "ago,",
+     "start": 6.66,
+     "end": 6.98
+    },
+    {
+     "w": "I",
+     "start": 7.18,
+     "end": 7.26
+    },
+    {
+     "w": "took",
+     "start": 7.26,
+     "end": 7.4
+    },
+    {
+     "w": "a",
+     "start": 7.4,
+     "end": 7.58
+    },
+    {
+     "w": "winter",
+     "start": 7.58,
+     "end": 7.8
+    },
+    {
+     "w": "job",
+     "start": 7.8,
+     "end": 8.1
+    },
+    {
+     "w": "on",
+     "start": 8.1,
+     "end": 8.3
+    },
+    {
+     "w": "a",
+     "start": 8.3,
+     "end": 8.42
+    },
+    {
+     "w": "sheep",
+     "start": 8.42,
+     "end": 8.62
+    },
+    {
+     "w": "farm",
+     "start": 8.62,
+     "end": 8.94
+    },
+    {
+     "w": "in",
+     "start": 8.94,
+     "end": 9.12
+    },
+    {
+     "w": "*north",
+     "start": 9.12,
+     "end": 9.28
+    },
+    {
+     "w": "Iceland.*",
+     "start": 9.28,
+     "end": 9.69
+    }
+   ]
+  },
+  {
+   "scene": "s3",
+   "text": "The farmer, Sigga, taped three rules to my fridge.",
+   "voice": "n",
+   "start": 10.21,
+   "end": 13.24,
+   "words": [
+    {
+     "w": "The",
+     "start": 10.22,
+     "end": 10.3
+    },
+    {
+     "w": "farmer,",
+     "start": 10.3,
+     "end": 10.6
+    },
+    {
+     "w": "Sigga,",
+     "start": 11.07,
+     "end": 11.12
+    },
+    {
+     "w": "taped",
+     "start": 11.54,
+     "end": 11.72
+    },
+    {
+     "w": "three",
+     "start": 11.72,
+     "end": 12.12
+    },
+    {
+     "w": "rules",
+     "start": 12.12,
+     "end": 12.48
+    },
+    {
+     "w": "to",
+     "start": 12.48,
+     "end": 12.68
+    },
+    {
+     "w": "my",
+     "start": 12.68,
+     "end": 12.84
+    },
+    {
+     "w": "fridge.",
+     "start": 12.84,
+     "end": 13.18
+    }
+   ]
+  },
+  {
+   "scene": "s3",
+   "text": "One. Have something *new to wear* before Christmas Eve.",
+   "voice": "n",
+   "start": 13.81,
+   "end": 16.69,
+   "words": [
+    {
+     "w": "One.",
+     "start": 14.04,
+     "end": 14.06
+    },
+    {
+     "w": "Have",
+     "start": 14.66,
+     "end": 14.76
+    },
+    {
+     "w": "something",
+     "start": 14.76,
+     "end": 15.1
+    },
+    {
+     "w": "*new",
+     "start": 15.1,
+     "end": 15.38
+    },
+    {
+     "w": "to",
+     "start": 15.38,
+     "end": 15.5
+    },
+    {
+     "w": "wear*",
+     "start": 15.5,
+     "end": 15.72
+    },
+    {
+     "w": "before",
+     "start": 15.72,
+     "end": 16.04
+    },
+    {
+     "w": "Christmas",
+     "start": 16.04,
+     "end": 16.4
+    },
+    {
+     "w": "Eve.",
+     "start": 16.4,
+     "end": 16.69
+    }
+   ]
+  },
+  {
+   "scene": "s3",
+   "text": "Two. If it looks in, *stand in the light,* so it can see.",
+   "voice": "n",
+   "start": 17.36,
+   "end": 20.84,
+   "words": [
+    {
+     "w": "Two.",
+     "start": 17.36,
+     "end": 17.58
+    },
+    {
+     "w": "If",
+     "start": 18.12,
+     "end": 18.22
+    },
+    {
+     "w": "it",
+     "start": 18.22,
+     "end": 18.32
+    },
+    {
+     "w": "looks",
+     "start": 18.32,
+     "end": 18.54
+    },
+    {
+     "w": "in,",
+     "start": 18.54,
+     "end": 18.86
+    },
+    {
+     "w": "*stand",
+     "start": 19.3,
+     "end": 19.46
+    },
+    {
+     "w": "in",
+     "start": 19.46,
+     "end": 19.64
+    },
+    {
+     "w": "the",
+     "start": 19.64,
+     "end": 19.74
+    },
+    {
+     "w": "light,*",
+     "start": 19.74,
+     "end": 20.0
+    },
+    {
+     "w": "so",
+     "start": 20.0,
+     "end": 20.28
+    },
+    {
+     "w": "it",
+     "start": 20.28,
+     "end": 20.4
+    },
+    {
+     "w": "can",
+     "start": 20.4,
+     "end": 20.54
+    },
+    {
+     "w": "see.",
+     "start": 20.54,
+     "end": 20.84
+    }
+   ]
+  },
+  {
+   "scene": "s3",
+   "text": "Three. Whatever happens, *never open the door.*",
+   "voice": "n",
+   "start": 21.54,
+   "end": 24.84,
+   "words": [
+    {
+     "w": "Three.",
+     "start": 21.54,
+     "end": 21.82
+    },
+    {
+     "w": "Whatever",
+     "start": 22.42,
+     "end": 22.64
+    },
+    {
+     "w": "happens,",
+     "start": 22.64,
+     "end": 23.22
+    },
+    {
+     "w": "*never",
+     "start": 23.72,
+     "end": 23.9
+    },
+    {
+     "w": "open",
+     "start": 23.9,
+     "end": 24.38
+    },
+    {
+     "w": "the",
+     "start": 24.38,
+     "end": 24.56
+    },
+    {
+     "w": "door.*",
+     "start": 24.56,
+     "end": 24.8
+    }
+   ]
+  },
+  {
+   "scene": "s4",
+   "text": "Here, they say a huge cat walks the snow at Christmas. Anyone without new clothes... *it eats.*",
+   "voice": "n",
+   "start": 25.65,
+   "end": 31.97,
+   "words": [
+    {
+     "w": "Here,",
+     "start": 25.65,
+     "end": 25.88
+    },
+    {
+     "w": "they",
+     "start": 26.08,
+     "end": 26.24
+    },
+    {
+     "w": "say",
+     "start": 26.24,
+     "end": 26.42
+    },
+    {
+     "w": "a",
+     "start": 26.42,
+     "end": 26.6
+    },
+    {
+     "w": "huge",
+     "start": 26.6,
+     "end": 26.94
+    },
+    {
+     "w": "cat",
+     "start": 26.94,
+     "end": 27.38
+    },
+    {
+     "w": "walks",
+     "start": 27.38,
+     "end": 27.7
+    },
+    {
+     "w": "the",
+     "start": 27.7,
+     "end": 27.96
+    },
+    {
+     "w": "snow",
+     "start": 27.96,
+     "end": 28.22
+    },
+    {
+     "w": "at",
+     "start": 28.22,
+     "end": 28.4
+    },
+    {
+     "w": "Christmas.",
+     "start": 28.4,
+     "end": 28.74
+    },
+    {
+     "w": "Anyone",
+     "start": 28.74,
+     "end": 29.5
+    },
+    {
+     "w": "without",
+     "start": 29.5,
+     "end": 29.96
+    },
+    {
+     "w": "new",
+     "start": 29.96,
+     "end": 30.22
+    },
+    {
+     "w": "clothes...",
+     "start": 30.22,
+     "end": 30.74
+    },
+    {
+     "w": "*it",
+     "start": 31.24,
+     "end": 31.48
+    },
+    {
+     "w": "eats.*",
+     "start": 31.48,
+     "end": 31.86
+    }
+   ]
+  },
+  {
+   "scene": "s5",
+   "text": "So I laughed, and ordered a wool sweater online. *Out for delivery.* December 24th.",
+   "voice": "n",
+   "start": 32.58,
+   "end": 38.14,
+   "words": [
+    {
+     "w": "So",
+     "start": 32.58,
+     "end": 32.74
+    },
+    {
+     "w": "I",
+     "start": 32.74,
+     "end": 32.9
+    },
+    {
+     "w": "laughed,",
+     "start": 32.9,
+     "end": 33.24
+    },
+    {
+     "w": "and",
+     "start": 33.24,
+     "end": 33.6
+    },
+    {
+     "w": "ordered",
+     "start": 33.6,
+     "end": 33.82
+    },
+    {
+     "w": "a",
+     "start": 33.82,
+     "end": 33.96
+    },
+    {
+     "w": "wool",
+     "start": 33.96,
+     "end": 34.14
+    },
+    {
+     "w": "sweater",
+     "start": 34.14,
+     "end": 34.48
+    },
+    {
+     "w": "online.",
+     "start": 34.48,
+     "end": 35.0
+    },
+    {
+     "w": "*Out",
+     "start": 36.06,
+     "end": 36.16
+    },
+    {
+     "w": "for",
+     "start": 36.16,
+     "end": 36.36
+    },
+    {
+     "w": "delivery.*",
+     "start": 36.36,
+     "end": 36.82
+    },
+    {
+     "w": "December",
+     "start": 37.18,
+     "end": 37.44
+    },
+    {
+     "w": "24th.",
+     "start": 37.44,
+     "end": 38.14
+    }
+   ]
+  },
+  {
+   "scene": "s6",
+   "text": "At six p.m., the van stopped on the road. But the dot *kept going.* Off the road, across the lava field, *straight toward me.*",
+   "voice": "n",
+   "start": 39.12,
+   "end": 46.81,
+   "words": [
+    {
+     "w": "At",
+     "start": 39.12,
+     "end": 39.22
+    },
+    {
+     "w": "six",
+     "start": 39.22,
+     "end": 39.5
+    },
+    {
+     "w": "p.m.,",
+     "start": 39.5,
+     "end": 39.68
+    },
+    {
+     "w": "the",
+     "start": 39.68,
+     "end": 40.16
+    },
+    {
+     "w": "van",
+     "start": 40.16,
+     "end": 40.26
+    },
+    {
+     "w": "stopped",
+     "start": 40.26,
+     "end": 40.52
+    },
+    {
+     "w": "on",
+     "start": 40.52,
+     "end": 40.86
+    },
+    {
+     "w": "the",
+     "start": 40.86,
+     "end": 41.08
+    },
+    {
+     "w": "road.",
+     "start": 41.08,
+     "end": 41.18
+    },
+    {
+     "w": "But",
+     "start": 41.18,
+     "end": 41.52
+    },
+    {
+     "w": "the",
+     "start": 41.86,
+     "end": 42.04
+    },
+    {
+     "w": "dot",
+     "start": 42.04,
+     "end": 42.2
+    },
+    {
+     "w": "*kept",
+     "start": 42.2,
+     "end": 42.5
+    },
+    {
+     "w": "going.*",
+     "start": 42.5,
+     "end": 42.78
+    },
+    {
+     "w": "Off",
+     "start": 42.78,
+     "end": 43.24
+    },
+    {
+     "w": "the",
+     "start": 43.66,
+     "end": 43.96
+    },
+    {
+     "w": "road,",
+     "start": 43.96,
+     "end": 44.14
+    },
+    {
+     "w": "across",
+     "start": 44.14,
+     "end": 44.4
+    },
+    {
+     "w": "the",
+     "start": 44.46,
+     "end": 44.9
+    },
+    {
+     "w": "lava",
+     "start": 44.9,
+     "end": 45.14
+    },
+    {
+     "w": "field,",
+     "start": 45.14,
+     "end": 45.36
+    },
+    {
+     "w": "*straight",
+     "start": 45.36,
+     "end": 45.76
+    },
+    {
+     "w": "toward",
+     "start": 45.96,
+     "end": 46.28
+    },
+    {
+     "w": "me.*",
+     "start": 46.28,
+     "end": 46.6
+    }
+   ]
+  },
+  {
+   "scene": "s7",
+   "text": "Whatever had my sweater wasn't driving. It was *walking.* At the speed of something *very big.*",
+   "voice": "n",
+   "start": 47.45,
+   "end": 52.81,
+   "words": [
+    {
+     "w": "Whatever",
+     "start": 47.45,
+     "end": 47.64
+    },
+    {
+     "w": "had",
+     "start": 47.64,
+     "end": 47.9
+    },
+    {
+     "w": "my",
+     "start": 47.9,
+     "end": 48.08
+    },
+    {
+     "w": "sweater",
+     "start": 48.08,
+     "end": 48.44
+    },
+    {
+     "w": "wasn't",
+     "start": 48.44,
+     "end": 48.86
+    },
+    {
+     "w": "driving.",
+     "start": 48.86,
+     "end": 49.32
+    },
+    {
+     "w": "It",
+     "start": 49.66,
+     "end": 49.86
+    },
+    {
+     "w": "was",
+     "start": 49.86,
+     "end": 49.98
+    },
+    {
+     "w": "*walking.*",
+     "start": 49.98,
+     "end": 50.44
+    },
+    {
+     "w": "At",
+     "start": 50.44,
+     "end": 51.04
+    },
+    {
+     "w": "the",
+     "start": 51.04,
+     "end": 51.18
+    },
+    {
+     "w": "speed",
+     "start": 51.18,
+     "end": 51.52
+    },
+    {
+     "w": "of",
+     "start": 51.52,
+     "end": 51.7
+    },
+    {
+     "w": "something",
+     "start": 51.7,
+     "end": 52.02
+    },
+    {
+     "w": "*very",
+     "start": 52.02,
+     "end": 52.46
+    },
+    {
+     "w": "big.*",
+     "start": 52.46,
+     "end": 52.81
+    }
+   ]
+  },
+  {
+   "scene": "s8",
+   "text": "One by one, the farms down the valley *went dark.*",
+   "voice": "n",
+   "start": 53.54,
+   "end": 56.08,
+   "words": [
+    {
+     "w": "One",
+     "start": 53.54,
+     "end": 53.72
+    },
+    {
+     "w": "by",
+     "start": 53.72,
+     "end": 53.88
+    },
+    {
+     "w": "one,",
+     "start": 53.88,
+     "end": 54.28
+    },
+    {
+     "w": "the",
+     "start": 54.4,
+     "end": 54.54
+    },
+    {
+     "w": "farms",
+     "start": 54.54,
+     "end": 54.82
+    },
+    {
+     "w": "down",
+     "start": 54.82,
+     "end": 55.08
+    },
+    {
+     "w": "the",
+     "start": 55.08,
+     "end": 55.24
+    },
+    {
+     "w": "valley",
+     "start": 55.24,
+     "end": 55.52
+    },
+    {
+     "w": "*went",
+     "start": 55.52,
+     "end": 55.78
+    },
+    {
+     "w": "dark.*",
+     "start": 55.78,
+     "end": 56.08
+    }
+   ]
+  },
+  {
+   "scene": "s9",
+   "text": "Then the eye. I stood under the lamp in my old sweater, and it looked me up and down... *like a tailor.*",
+   "voice": "n",
+   "start": 56.77,
+   "end": 63.27,
+   "words": [
+    {
+     "w": "Then",
+     "start": 56.77,
+     "end": 57.06
+    },
+    {
+     "w": "the",
+     "start": 57.06,
+     "end": 57.42
+    },
+    {
+     "w": "eye.",
+     "start": 57.42,
+     "end": 57.78
+    },
+    {
+     "w": "I",
+     "start": 57.78,
+     "end": 58.6
+    },
+    {
+     "w": "stood",
+     "start": 58.6,
+     "end": 58.84
+    },
+    {
+     "w": "under",
+     "start": 58.84,
+     "end": 59.04
+    },
+    {
+     "w": "the",
+     "start": 59.04,
+     "end": 59.24
+    },
+    {
+     "w": "lamp",
+     "start": 59.24,
+     "end": 59.5
+    },
+    {
+     "w": "in",
+     "start": 59.5,
+     "end": 59.66
+    },
+    {
+     "w": "my",
+     "start": 59.66,
+     "end": 59.82
+    },
+    {
+     "w": "old",
+     "start": 59.82,
+     "end": 59.98
+    },
+    {
+     "w": "sweater,",
+     "start": 59.98,
+     "end": 60.42
+    },
+    {
+     "w": "and",
+     "start": 60.42,
+     "end": 60.78
+    },
+    {
+     "w": "it",
+     "start": 60.78,
+     "end": 60.9
+    },
+    {
+     "w": "looked",
+     "start": 60.9,
+     "end": 61.1
+    },
+    {
+     "w": "me",
+     "start": 61.1,
+     "end": 61.3
+    },
+    {
+     "w": "up",
+     "start": 61.3,
+     "end": 61.52
+    },
+    {
+     "w": "and",
+     "start": 61.52,
+     "end": 61.7
+    },
+    {
+     "w": "down...",
+     "start": 61.7,
+     "end": 62.04
+    },
+    {
+     "w": "*like",
+     "start": 62.04,
+     "end": 62.7
+    },
+    {
+     "w": "a",
+     "start": 62.7,
+     "end": 62.86
+    },
+    {
+     "w": "tailor.*",
+     "start": 62.86,
+     "end": 63.24
+    }
+   ]
+  },
+  {
+   "scene": "s10",
+   "text": "My phone buzzed. *Delivered.* With a proof-of-delivery photo.",
+   "voice": "n",
+   "start": 64.01,
+   "end": 67.57,
+   "words": [
+    {
+     "w": "My",
+     "start": 64.01,
+     "end": 64.12
+    },
+    {
+     "w": "phone",
+     "start": 64.12,
+     "end": 64.4
+    },
+    {
+     "w": "buzzed.",
+     "start": 64.4,
+     "end": 65.22
+    },
+    {
+     "w": "*Delivered.*",
+     "start": 65.22,
+     "end": 65.66
+    },
+    {
+     "w": "With",
+     "start": 66.28,
+     "end": 66.4
+    },
+    {
+     "w": "a",
+     "start": 66.4,
+     "end": 66.62
+    },
+    {
+     "w": "proof-of-delivery",
+     "start": 66.62,
+     "end": 66.8
+    },
+    {
+     "w": "photo.",
+     "start": 66.8,
+     "end": 67.16
+    }
+   ]
+  },
+  {
+   "scene": "s11",
+   "text": "It was my front door. *Taken from inside the house.*",
+   "voice": "n",
+   "start": 68.56,
+   "end": 71.7,
+   "words": [
+    {
+     "w": "It",
+     "start": 68.56,
+     "end": 68.64
+    },
+    {
+     "w": "was",
+     "start": 68.64,
+     "end": 68.74
+    },
+    {
+     "w": "my",
+     "start": 68.74,
+     "end": 68.96
+    },
+    {
+     "w": "front",
+     "start": 68.96,
+     "end": 69.22
+    },
+    {
+     "w": "door.",
+     "start": 69.22,
+     "end": 69.6
+    },
+    {
+     "w": "*Taken",
+     "start": 69.94,
+     "end": 70.24
+    },
+    {
+     "w": "from",
+     "start": 70.24,
+     "end": 70.56
+    },
+    {
+     "w": "inside",
+     "start": 70.56,
+     "end": 71.06
+    },
+    {
+     "w": "the",
+     "start": 71.06,
+     "end": 71.28
+    },
+    {
+     "w": "house.*",
+     "start": 71.28,
+     "end": 71.58
+    }
+   ]
+  },
+  {
+   "scene": "s12",
+   "text": "The lamp is still on. Do I keep standing in it... *or run?*",
+   "voice": "n",
+   "start": 72.77,
+   "end": 76.55,
+   "words": [
+    {
+     "w": "The",
+     "start": 72.77,
+     "end": 72.88
+    },
+    {
+     "w": "lamp",
+     "start": 72.88,
+     "end": 73.12
+    },
+    {
+     "w": "is",
+     "start": 73.12,
+     "end": 73.3
+    },
+    {
+     "w": "still",
+     "start": 73.3,
+     "end": 73.58
+    },
+    {
+     "w": "on.",
+     "start": 73.58,
+     "end": 73.94
+    },
+    {
+     "w": "Do",
+     "start": 74.5,
+     "end": 74.58
+    },
+    {
+     "w": "I",
+     "start": 74.58,
+     "end": 74.68
+    },
+    {
+     "w": "keep",
+     "start": 74.68,
+     "end": 74.88
+    },
+    {
+     "w": "standing",
+     "start": 74.88,
+     "end": 75.28
+    },
+    {
+     "w": "in",
+     "start": 75.28,
+     "end": 75.52
+    },
+    {
+     "w": "it...",
+     "start": 75.52,
+     "end": 75.84
+    },
+    {
+     "w": "*or",
+     "start": 75.84,
+     "end": 76.26
+    },
+    {
+     "w": "run?*",
+     "start": 76.26,
+     "end": 76.55
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "start": 0,
+   "end": 6.22
+  },
+  {
+   "id": "s2",
+   "start": 6.27,
+   "end": 10.16
+  },
+  {
+   "id": "s3",
+   "start": 10.21,
+   "end": 25.6
+  },
+  {
+   "id": "s4",
+   "start": 25.65,
+   "end": 32.53
+  },
+  {
+   "id": "s5",
+   "start": 32.58,
+   "end": 39.07
+  },
+  {
+   "id": "s6",
+   "start": 39.12,
+   "end": 47.4
+  },
+  {
+   "id": "s7",
+   "start": 47.45,
+   "end": 53.49
+  },
+  {
+   "id": "s8",
+   "start": 53.54,
+   "end": 56.72
+  },
+  {
+   "id": "s9",
+   "start": 56.77,
+   "end": 63.96
+  },
+  {
+   "id": "s10",
+   "start": 64.01,
+   "end": 68.51
+  },
+  {
+   "id": "s11",
+   "start": 68.56,
+   "end": 72.72
+  },
+  {
+   "id": "s12",
+   "start": 72.77,
+   "end": 80.55
+  }
+ ]
+}
