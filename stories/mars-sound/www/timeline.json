@@ -1,0 +1,1303 @@
+{
+ "total": 86.78,
+ "lines": [
+  {
+   "scene": "c1",
+   "text": "On Mars, sound has *two speeds.* High notes travel *faster* than low ones.",
+   "voice": "n",
+   "start": 0.17,
+   "end": 5.01,
+   "words": [
+    {
+     "w": "On",
+     "start": 0.17,
+     "end": 0.33
+    },
+    {
+     "w": "Mars,",
+     "start": 0.33,
+     "end": 0.75
+    },
+    {
+     "w": "sound",
+     "start": 1.31,
+     "end": 1.39
+    },
+    {
+     "w": "has",
+     "start": 1.39,
+     "end": 1.69
+    },
+    {
+     "w": "*two",
+     "start": 1.69,
+     "end": 2.01
+    },
+    {
+     "w": "speeds.*",
+     "start": 2.01,
+     "end": 2.43
+    },
+    {
+     "w": "High",
+     "start": 3.11,
+     "end": 3.19
+    },
+    {
+     "w": "notes",
+     "start": 3.19,
+     "end": 3.45
+    },
+    {
+     "w": "travel",
+     "start": 3.45,
+     "end": 3.77
+    },
+    {
+     "w": "*faster*",
+     "start": 3.77,
+     "end": 4.17
+    },
+    {
+     "w": "than",
+     "start": 4.17,
+     "end": 4.47
+    },
+    {
+     "w": "low",
+     "start": 4.47,
+     "end": 4.69
+    },
+    {
+     "w": "ones.",
+     "start": 4.69,
+     "end": 4.97
+    }
+   ]
+  },
+  {
+   "scene": "c2",
+   "text": "We know because in 2021, NASA's Perseverance rover landed there with *microphones.*",
+   "voice": "n",
+   "start": 5.48,
+   "end": 10.41,
+   "words": [
+    {
+     "w": "We",
+     "start": 5.48,
+     "end": 5.59
+    },
+    {
+     "w": "know",
+     "start": 5.59,
+     "end": 5.83
+    },
+    {
+     "w": "because",
+     "start": 5.83,
+     "end": 6.19
+    },
+    {
+     "w": "in",
+     "start": 6.19,
+     "end": 6.35
+    },
+    {
+     "w": "2021,",
+     "start": 6.35,
+     "end": 7.15
+    },
+    {
+     "w": "NASA's",
+     "start": 7.67,
+     "end": 7.99
+    },
+    {
+     "w": "Perseverance",
+     "start": 7.99,
+     "end": 8.63
+    },
+    {
+     "w": "rover",
+     "start": 8.63,
+     "end": 8.85
+    },
+    {
+     "w": "landed",
+     "start": 8.85,
+     "end": 9.25
+    },
+    {
+     "w": "there",
+     "start": 9.25,
+     "end": 9.55
+    },
+    {
+     "w": "with",
+     "start": 9.55,
+     "end": 9.71
+    },
+    {
+     "w": "*microphones.*",
+     "start": 9.71,
+     "end": 10.19
+    }
+   ]
+  },
+  {
+   "scene": "c3",
+   "text": "On Earth, sound moves at about *343 meters a second.* High or low, every pitch, the same speed.",
+   "voice": "n",
+   "start": 11.09,
+   "end": 17.84,
+   "words": [
+    {
+     "w": "On",
+     "start": 11.09,
+     "end": 11.21
+    },
+    {
+     "w": "Earth,",
+     "start": 11.21,
+     "end": 11.55
+    },
+    {
+     "w": "sound",
+     "start": 12.05,
+     "end": 12.17
+    },
+    {
+     "w": "moves",
+     "start": 12.17,
+     "end": 12.41
+    },
+    {
+     "w": "at",
+     "start": 12.41,
+     "end": 12.61
+    },
+    {
+     "w": "about",
+     "start": 12.61,
+     "end": 12.81
+    },
+    {
+     "w": "*343",
+     "start": 12.81,
+     "end": 13.59
+    },
+    {
+     "w": "meters",
+     "start": 13.59,
+     "end": 14.17
+    },
+    {
+     "w": "a",
+     "start": 14.17,
+     "end": 14.47
+    },
+    {
+     "w": "second.*",
+     "start": 14.47,
+     "end": 14.77
+    },
+    {
+     "w": "High",
+     "start": 15.21,
+     "end": 15.47
+    },
+    {
+     "w": "or",
+     "start": 15.47,
+     "end": 15.69
+    },
+    {
+     "w": "low,",
+     "start": 15.69,
+     "end": 15.91
+    },
+    {
+     "w": "every",
+     "start": 16.25,
+     "end": 16.53
+    },
+    {
+     "w": "pitch,",
+     "start": 16.53,
+     "end": 16.83
+    },
+    {
+     "w": "the",
+     "start": 17.19,
+     "end": 17.23
+    },
+    {
+     "w": "same",
+     "start": 17.23,
+     "end": 17.47
+    },
+    {
+     "w": "speed.",
+     "start": 17.47,
+     "end": 17.81
+    }
+   ]
+  },
+  {
+   "scene": "c4",
+   "text": "On Mars, the rover recorded the helicopter Ingenuity humming at *84 hertz.* That low sound moved at about *240 meters a second.*",
+   "voice": "n",
+   "start": 18.56,
+   "end": 26.95,
+   "words": [
+    {
+     "w": "On",
+     "start": 18.56,
+     "end": 18.67
+    },
+    {
+     "w": "Mars,",
+     "start": 18.67,
+     "end": 19.13
+    },
+    {
+     "w": "the",
+     "start": 19.33,
+     "end": 19.47
+    },
+    {
+     "w": "rover",
+     "start": 19.47,
+     "end": 19.73
+    },
+    {
+     "w": "recorded",
+     "start": 19.73,
+     "end": 20.19
+    },
+    {
+     "w": "the",
+     "start": 20.19,
+     "end": 20.37
+    },
+    {
+     "w": "helicopter",
+     "start": 20.37,
+     "end": 20.77
+    },
+    {
+     "w": "Ingenuity",
+     "start": 20.77,
+     "end": 21.47
+    },
+    {
+     "w": "humming",
+     "start": 21.47,
+     "end": 21.89
+    },
+    {
+     "w": "at",
+     "start": 21.89,
+     "end": 22.17
+    },
+    {
+     "w": "*84",
+     "start": 22.17,
+     "end": 22.75
+    },
+    {
+     "w": "hertz.*",
+     "start": 22.75,
+     "end": 23.33
+    },
+    {
+     "w": "That",
+     "start": 23.57,
+     "end": 23.83
+    },
+    {
+     "w": "low",
+     "start": 23.83,
+     "end": 24.13
+    },
+    {
+     "w": "sound",
+     "start": 24.13,
+     "end": 24.53
+    },
+    {
+     "w": "moved",
+     "start": 24.53,
+     "end": 24.81
+    },
+    {
+     "w": "at",
+     "start": 24.81,
+     "end": 24.99
+    },
+    {
+     "w": "about",
+     "start": 24.99,
+     "end": 25.19
+    },
+    {
+     "w": "*240",
+     "start": 25.19,
+     "end": 26.01
+    },
+    {
+     "w": "meters",
+     "start": 26.01,
+     "end": 26.37
+    },
+    {
+     "w": "a",
+     "start": 26.37,
+     "end": 26.63
+    },
+    {
+     "w": "second.*",
+     "start": 26.63,
+     "end": 26.93
+    }
+   ]
+  },
+  {
+   "scene": "c5",
+   "text": "Then the rover zapped a rock with its laser. The sharp, high *clack* travelled at about *250.*",
+   "voice": "n",
+   "start": 27.59,
+   "end": 33.34,
+   "words": [
+    {
+     "w": "Then",
+     "start": 27.59,
+     "end": 27.83
+    },
+    {
+     "w": "the",
+     "start": 28.01,
+     "end": 28.11
+    },
+    {
+     "w": "rover",
+     "start": 28.11,
+     "end": 28.35
+    },
+    {
+     "w": "zapped",
+     "start": 28.35,
+     "end": 28.81
+    },
+    {
+     "w": "a",
+     "start": 28.81,
+     "end": 28.97
+    },
+    {
+     "w": "rock",
+     "start": 28.97,
+     "end": 29.21
+    },
+    {
+     "w": "with",
+     "start": 29.21,
+     "end": 29.39
+    },
+    {
+     "w": "its",
+     "start": 29.39,
+     "end": 29.55
+    },
+    {
+     "w": "laser.",
+     "start": 29.55,
+     "end": 29.89
+    },
+    {
+     "w": "The",
+     "start": 30.31,
+     "end": 30.47
+    },
+    {
+     "w": "sharp,",
+     "start": 30.47,
+     "end": 30.73
+    },
+    {
+     "w": "high",
+     "start": 30.83,
+     "end": 31.15
+    },
+    {
+     "w": "*clack*",
+     "start": 31.15,
+     "end": 31.67
+    },
+    {
+     "w": "travelled",
+     "start": 31.85,
+     "end": 31.9
+    },
+    {
+     "w": "at",
+     "start": 32.03,
+     "end": 32.21
+    },
+    {
+     "w": "about",
+     "start": 32.21,
+     "end": 32.41
+    },
+    {
+     "w": "*250.*",
+     "start": 32.41,
+     "end": 32.97
+    }
+   ]
+  },
+  {
+   "scene": "c6",
+   "text": "The dividing line is around *240 hertz.* That's a little below *middle C* on a piano.",
+   "voice": "n",
+   "start": 33.95,
+   "end": 38.88,
+   "words": [
+    {
+     "w": "The",
+     "start": 33.95,
+     "end": 34.03
+    },
+    {
+     "w": "dividing",
+     "start": 34.03,
+     "end": 34.41
+    },
+    {
+     "w": "line",
+     "start": 34.41,
+     "end": 34.71
+    },
+    {
+     "w": "is",
+     "start": 34.71,
+     "end": 34.91
+    },
+    {
+     "w": "around",
+     "start": 34.91,
+     "end": 35.15
+    },
+    {
+     "w": "*240",
+     "start": 35.15,
+     "end": 35.99
+    },
+    {
+     "w": "hertz.*",
+     "start": 35.99,
+     "end": 36.63
+    },
+    {
+     "w": "That's",
+     "start": 36.77,
+     "end": 37.03
+    },
+    {
+     "w": "a",
+     "start": 37.03,
+     "end": 37.13
+    },
+    {
+     "w": "little",
+     "start": 37.13,
+     "end": 37.29
+    },
+    {
+     "w": "below",
+     "start": 37.29,
+     "end": 37.61
+    },
+    {
+     "w": "*middle",
+     "start": 37.61,
+     "end": 37.87
+    },
+    {
+     "w": "C*",
+     "start": 37.87,
+     "end": 38.23
+    },
+    {
+     "w": "on",
+     "start": 38.23,
+     "end": 38.41
+    },
+    {
+     "w": "a",
+     "start": 38.41,
+     "end": 38.53
+    },
+    {
+     "w": "piano.",
+     "start": 38.53,
+     "end": 38.79
+    }
+   ]
+  },
+  {
+   "scene": "c7",
+   "text": "Why? Mars air is about *160 times thinner* than ours, and it's mostly *carbon dioxide.*",
+   "voice": "n",
+   "start": 39.55,
+   "end": 45.68,
+   "words": [
+    {
+     "w": "Why?",
+     "start": 39.55,
+     "end": 39.77
+    },
+    {
+     "w": "Mars",
+     "start": 40.73,
+     "end": 40.73
+    },
+    {
+     "w": "air",
+     "start": 40.99,
+     "end": 41.01
+    },
+    {
+     "w": "is",
+     "start": 41.01,
+     "end": 41.21
+    },
+    {
+     "w": "about",
+     "start": 41.21,
+     "end": 41.41
+    },
+    {
+     "w": "*160",
+     "start": 41.41,
+     "end": 42.27
+    },
+    {
+     "w": "times",
+     "start": 42.27,
+     "end": 42.77
+    },
+    {
+     "w": "thinner*",
+     "start": 42.77,
+     "end": 43.15
+    },
+    {
+     "w": "than",
+     "start": 43.15,
+     "end": 43.33
+    },
+    {
+     "w": "ours,",
+     "start": 43.33,
+     "end": 43.67
+    },
+    {
+     "w": "and",
+     "start": 43.87,
+     "end": 44.19
+    },
+    {
+     "w": "it's",
+     "start": 44.19,
+     "end": 44.41
+    },
+    {
+     "w": "mostly",
+     "start": 44.41,
+     "end": 44.77
+    },
+    {
+     "w": "*carbon",
+     "start": 44.77,
+     "end": 45.07
+    },
+    {
+     "w": "dioxide.*",
+     "start": 45.07,
+     "end": 45.65
+    }
+   ]
+  },
+  {
+   "scene": "c8",
+   "text": "And carbon dioxide reacts differently to fast vibrations than to slow ones. So the *high notes slip through quicker.*",
+   "voice": "n",
+   "start": 46.14,
+   "end": 52.32,
+   "words": [
+    {
+     "w": "And",
+     "start": 46.14,
+     "end": 46.27
+    },
+    {
+     "w": "carbon",
+     "start": 46.27,
+     "end": 46.55
+    },
+    {
+     "w": "dioxide",
+     "start": 46.55,
+     "end": 47.11
+    },
+    {
+     "w": "reacts",
+     "start": 47.11,
+     "end": 47.47
+    },
+    {
+     "w": "differently",
+     "start": 47.47,
+     "end": 47.95
+    },
+    {
+     "w": "to",
+     "start": 47.95,
+     "end": 48.19
+    },
+    {
+     "w": "fast",
+     "start": 48.19,
+     "end": 48.53
+    },
+    {
+     "w": "vibrations",
+     "start": 48.53,
+     "end": 49.03
+    },
+    {
+     "w": "than",
+     "start": 49.03,
+     "end": 49.37
+    },
+    {
+     "w": "to",
+     "start": 49.37,
+     "end": 49.53
+    },
+    {
+     "w": "slow",
+     "start": 49.53,
+     "end": 49.73
+    },
+    {
+     "w": "ones.",
+     "start": 49.73,
+     "end": 50.03
+    },
+    {
+     "w": "So",
+     "start": 50.33,
+     "end": 50.65
+    },
+    {
+     "w": "the",
+     "start": 50.65,
+     "end": 50.85
+    },
+    {
+     "w": "*high",
+     "start": 50.85,
+     "end": 51.07
+    },
+    {
+     "w": "notes",
+     "start": 51.07,
+     "end": 51.37
+    },
+    {
+     "w": "slip",
+     "start": 51.37,
+     "end": 51.71
+    },
+    {
+     "w": "through",
+     "start": 51.71,
+     "end": 51.99
+    },
+    {
+     "w": "quicker.*",
+     "start": 51.99,
+     "end": 52.23
+    }
+   ]
+  },
+  {
+   "scene": "c9",
+   "text": "Mars is also *quiet.* So quiet, the team first thought the microphone was *broken.*",
+   "voice": "n",
+   "start": 52.98,
+   "end": 57.98,
+   "words": [
+    {
+     "w": "Mars",
+     "start": 53.07,
+     "end": 53.31
+    },
+    {
+     "w": "is",
+     "start": 53.31,
+     "end": 53.53
+    },
+    {
+     "w": "also",
+     "start": 53.53,
+     "end": 53.95
+    },
+    {
+     "w": "*quiet.*",
+     "start": 53.95,
+     "end": 54.45
+    },
+    {
+     "w": "So",
+     "start": 54.45,
+     "end": 55.21
+    },
+    {
+     "w": "quiet,",
+     "start": 55.21,
+     "end": 55.57
+    },
+    {
+     "w": "the",
+     "start": 55.85,
+     "end": 55.91
+    },
+    {
+     "w": "team",
+     "start": 55.91,
+     "end": 56.11
+    },
+    {
+     "w": "first",
+     "start": 56.11,
+     "end": 56.41
+    },
+    {
+     "w": "thought",
+     "start": 56.41,
+     "end": 56.67
+    },
+    {
+     "w": "the",
+     "start": 56.67,
+     "end": 56.85
+    },
+    {
+     "w": "microphone",
+     "start": 56.85,
+     "end": 57.29
+    },
+    {
+     "w": "was",
+     "start": 57.29,
+     "end": 57.51
+    },
+    {
+     "w": "*broken.*",
+     "start": 57.51,
+     "end": 57.97
+    }
+   ]
+  },
+  {
+   "scene": "c10",
+   "text": "On Earth, a sound can carry about *65 meters.* On Mars, it fades out at about *8.*",
+   "voice": "n",
+   "start": 58.65,
+   "end": 64.24,
+   "words": [
+    {
+     "w": "On",
+     "start": 58.65,
+     "end": 58.79
+    },
+    {
+     "w": "Earth,",
+     "start": 58.79,
+     "end": 59.09
+    },
+    {
+     "w": "a",
+     "start": 59.35,
+     "end": 59.49
+    },
+    {
+     "w": "sound",
+     "start": 59.49,
+     "end": 59.73
+    },
+    {
+     "w": "can",
+     "start": 59.73,
+     "end": 59.93
+    },
+    {
+     "w": "carry",
+     "start": 59.93,
+     "end": 60.21
+    },
+    {
+     "w": "about",
+     "start": 60.21,
+     "end": 60.49
+    },
+    {
+     "w": "*65",
+     "start": 60.49,
+     "end": 61.13
+    },
+    {
+     "w": "meters.*",
+     "start": 61.13,
+     "end": 61.45
+    },
+    {
+     "w": "On",
+     "start": 62.07,
+     "end": 62.25
+    },
+    {
+     "w": "Mars,",
+     "start": 62.25,
+     "end": 62.53
+    },
+    {
+     "w": "it",
+     "start": 62.83,
+     "end": 62.97
+    },
+    {
+     "w": "fades",
+     "start": 62.97,
+     "end": 63.25
+    },
+    {
+     "w": "out",
+     "start": 63.25,
+     "end": 63.51
+    },
+    {
+     "w": "at",
+     "start": 63.51,
+     "end": 63.63
+    },
+    {
+     "w": "about",
+     "start": 63.63,
+     "end": 63.85
+    },
+    {
+     "w": "*8.*",
+     "start": 63.85,
+     "end": 64.19
+    }
+   ]
+  },
+  {
+   "scene": "c11",
+   "text": "And by then, the *high-pitched sounds are gone completely.*",
+   "voice": "n",
+   "start": 64.69,
+   "end": 67.35,
+   "words": [
+    {
+     "w": "And",
+     "start": 64.69,
+     "end": 64.79
+    },
+    {
+     "w": "by",
+     "start": 64.79,
+     "end": 64.91
+    },
+    {
+     "w": "then,",
+     "start": 64.91,
+     "end": 65.23
+    },
+    {
+     "w": "the",
+     "start": 65.39,
+     "end": 65.53
+    },
+    {
+     "w": "*high-pitched",
+     "start": 65.53,
+     "end": 65.73
+    },
+    {
+     "w": "sounds",
+     "start": 65.73,
+     "end": 65.95
+    },
+    {
+     "w": "are",
+     "start": 65.95,
+     "end": 66.31
+    },
+    {
+     "w": "gone",
+     "start": 66.31,
+     "end": 66.51
+    },
+    {
+     "w": "completely.*",
+     "start": 66.51,
+     "end": 66.73
+    }
+   ]
+  },
+  {
+   "scene": "c12",
+   "text": "So a friend shouting across a parking lot on Mars? You'd hear *nothing.*",
+   "voice": "n",
+   "start": 67.84,
+   "end": 71.75,
+   "words": [
+    {
+     "w": "So",
+     "start": 67.84,
+     "end": 68.05
+    },
+    {
+     "w": "a",
+     "start": 68.23,
+     "end": 68.35
+    },
+    {
+     "w": "friend",
+     "start": 68.35,
+     "end": 68.61
+    },
+    {
+     "w": "shouting",
+     "start": 68.61,
+     "end": 68.91
+    },
+    {
+     "w": "across",
+     "start": 68.91,
+     "end": 69.31
+    },
+    {
+     "w": "a",
+     "start": 69.31,
+     "end": 69.51
+    },
+    {
+     "w": "parking",
+     "start": 69.51,
+     "end": 69.79
+    },
+    {
+     "w": "lot",
+     "start": 69.79,
+     "end": 70.01
+    },
+    {
+     "w": "on",
+     "start": 70.01,
+     "end": 70.19
+    },
+    {
+     "w": "Mars?",
+     "start": 70.19,
+     "end": 70.49
+    },
+    {
+     "w": "You'd",
+     "start": 70.87,
+     "end": 71.17
+    },
+    {
+     "w": "hear",
+     "start": 71.17,
+     "end": 71.29
+    },
+    {
+     "w": "*nothing.*",
+     "start": 71.29,
+     "end": 71.65
+    }
+   ]
+  },
+  {
+   "scene": "c13",
+   "text": "Up close, you'd hear them. Muffled. With the low part of their voice arriving a *hair behind* the high part.",
+   "voice": "n",
+   "start": 72.4,
+   "end": 78.18,
+   "words": [
+    {
+     "w": "Up",
+     "start": 72.4,
+     "end": 72.53
+    },
+    {
+     "w": "close,",
+     "start": 72.53,
+     "end": 72.85
+    },
+    {
+     "w": "you'd",
+     "start": 73.21,
+     "end": 73.43
+    },
+    {
+     "w": "hear",
+     "start": 73.43,
+     "end": 73.59
+    },
+    {
+     "w": "them.",
+     "start": 73.59,
+     "end": 73.89
+    },
+    {
+     "w": "Muffled.",
+     "start": 74.19,
+     "end": 74.61
+    },
+    {
+     "w": "With",
+     "start": 74.99,
+     "end": 75.15
+    },
+    {
+     "w": "the",
+     "start": 75.15,
+     "end": 75.31
+    },
+    {
+     "w": "low",
+     "start": 75.31,
+     "end": 75.51
+    },
+    {
+     "w": "part",
+     "start": 75.51,
+     "end": 75.73
+    },
+    {
+     "w": "of",
+     "start": 75.73,
+     "end": 75.85
+    },
+    {
+     "w": "their",
+     "start": 75.85,
+     "end": 75.99
+    },
+    {
+     "w": "voice",
+     "start": 75.99,
+     "end": 76.25
+    },
+    {
+     "w": "arriving",
+     "start": 76.25,
+     "end": 76.63
+    },
+    {
+     "w": "a",
+     "start": 76.63,
+     "end": 76.89
+    },
+    {
+     "w": "*hair",
+     "start": 76.89,
+     "end": 77.11
+    },
+    {
+     "w": "behind*",
+     "start": 77.11,
+     "end": 77.59
+    },
+    {
+     "w": "the",
+     "start": 77.59,
+     "end": 77.79
+    },
+    {
+     "w": "high",
+     "start": 77.79,
+     "end": 77.99
+    },
+    {
+     "w": "part.",
+     "start": 77.99,
+     "end": 78.18
+    }
+   ]
+  },
+  {
+   "scene": "c14",
+   "text": "So if you played a song on Mars... would it still be *the same song?*",
+   "voice": "n",
+   "start": 78.87,
+   "end": 82.78,
+   "words": [
+    {
+     "w": "So",
+     "start": 78.87,
+     "end": 79.03
+    },
+    {
+     "w": "if",
+     "start": 79.03,
+     "end": 79.15
+    },
+    {
+     "w": "you",
+     "start": 79.15,
+     "end": 79.29
+    },
+    {
+     "w": "played",
+     "start": 79.29,
+     "end": 79.51
+    },
+    {
+     "w": "a",
+     "start": 79.51,
+     "end": 79.65
+    },
+    {
+     "w": "song",
+     "start": 79.65,
+     "end": 79.99
+    },
+    {
+     "w": "on",
+     "start": 79.99,
+     "end": 80.23
+    },
+    {
+     "w": "Mars...",
+     "start": 80.23,
+     "end": 80.67
+    },
+    {
+     "w": "would",
+     "start": 81.21,
+     "end": 81.37
+    },
+    {
+     "w": "it",
+     "start": 81.37,
+     "end": 81.49
+    },
+    {
+     "w": "still",
+     "start": 81.49,
+     "end": 81.75
+    },
+    {
+     "w": "be",
+     "start": 81.75,
+     "end": 81.91
+    },
+    {
+     "w": "*the",
+     "start": 81.91,
+     "end": 82.07
+    },
+    {
+     "w": "same",
+     "start": 82.07,
+     "end": 82.33
+    },
+    {
+     "w": "song?*",
+     "start": 82.33,
+     "end": 82.67
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "c1",
+   "start": 0,
+   "end": 5.43
+  },
+  {
+   "id": "c2",
+   "start": 5.48,
+   "end": 11.04
+  },
+  {
+   "id": "c3",
+   "start": 11.09,
+   "end": 18.51
+  },
+  {
+   "id": "c4",
+   "start": 18.56,
+   "end": 27.54
+  },
+  {
+   "id": "c5",
+   "start": 27.59,
+   "end": 33.9
+  },
+  {
+   "id": "c6",
+   "start": 33.95,
+   "end": 39.5
+  },
+  {
+   "id": "c7",
+   "start": 39.55,
+   "end": 46.09
+  },
+  {
+   "id": "c8",
+   "start": 46.14,
+   "end": 52.93
+  },
+  {
+   "id": "c9",
+   "start": 52.98,
+   "end": 58.6
+  },
+  {
+   "id": "c10",
+   "start": 58.65,
+   "end": 64.64
+  },
+  {
+   "id": "c11",
+   "start": 64.69,
+   "end": 67.79
+  },
+  {
+   "id": "c12",
+   "start": 67.84,
+   "end": 72.35
+  },
+  {
+   "id": "c13",
+   "start": 72.4,
+   "end": 78.82
+  },
+  {
+   "id": "c14",
+   "start": 78.87,
+   "end": 86.78
+  }
+ ]
+}
