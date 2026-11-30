@@ -1,0 +1,1157 @@
+{
+ "total": 73.3,
+ "lines": [
+  {
+   "scene": "s1",
+   "text": "There are *forty people* on my porch. And every one of them has *a key to my house.*",
+   "voice": "n",
+   "start": 0.17,
+   "end": 4.9,
+   "words": [
+    {
+     "w": "There",
+     "start": 0.17,
+     "end": 0.29
+    },
+    {
+     "w": "are",
+     "start": 0.29,
+     "end": 0.53
+    },
+    {
+     "w": "*forty",
+     "start": 0.53,
+     "end": 0.83
+    },
+    {
+     "w": "people*",
+     "start": 0.83,
+     "end": 1.23
+    },
+    {
+     "w": "on",
+     "start": 1.23,
+     "end": 1.45
+    },
+    {
+     "w": "my",
+     "start": 1.45,
+     "end": 1.61
+    },
+    {
+     "w": "porch.",
+     "start": 1.61,
+     "end": 1.93
+    },
+    {
+     "w": "And",
+     "start": 2.45,
+     "end": 2.65
+    },
+    {
+     "w": "every",
+     "start": 2.65,
+     "end": 3.03
+    },
+    {
+     "w": "one",
+     "start": 3.03,
+     "end": 3.31
+    },
+    {
+     "w": "of",
+     "start": 3.31,
+     "end": 3.41
+    },
+    {
+     "w": "them",
+     "start": 3.41,
+     "end": 3.57
+    },
+    {
+     "w": "has",
+     "start": 3.57,
+     "end": 3.77
+    },
+    {
+     "w": "*a",
+     "start": 3.77,
+     "end": 3.97
+    },
+    {
+     "w": "key",
+     "start": 3.97,
+     "end": 4.09
+    },
+    {
+     "w": "to",
+     "start": 4.09,
+     "end": 4.25
+    },
+    {
+     "w": "my",
+     "start": 4.25,
+     "end": 4.43
+    },
+    {
+     "w": "house.*",
+     "start": 4.43,
+     "end": 4.71
+    }
+   ]
+  },
+  {
+   "scene": "s2",
+   "text": "Yesterday morning, everyone in my town woke up with one new key on their keyring. Brass. Tagged *Spare.*",
+   "voice": "n",
+   "start": 5.54,
+   "end": 12.29,
+   "words": [
+    {
+     "w": "Yesterday",
+     "start": 5.54,
+     "end": 5.91
+    },
+    {
+     "w": "morning,",
+     "start": 5.91,
+     "end": 6.35
+    },
+    {
+     "w": "everyone",
+     "start": 6.57,
+     "end": 6.89
+    },
+    {
+     "w": "in",
+     "start": 6.89,
+     "end": 7.15
+    },
+    {
+     "w": "my",
+     "start": 7.15,
+     "end": 7.31
+    },
+    {
+     "w": "town",
+     "start": 7.31,
+     "end": 7.63
+    },
+    {
+     "w": "woke",
+     "start": 7.63,
+     "end": 7.87
+    },
+    {
+     "w": "up",
+     "start": 7.87,
+     "end": 8.09
+    },
+    {
+     "w": "with",
+     "start": 8.09,
+     "end": 8.23
+    },
+    {
+     "w": "one",
+     "start": 8.23,
+     "end": 8.53
+    },
+    {
+     "w": "new",
+     "start": 8.53,
+     "end": 8.83
+    },
+    {
+     "w": "key",
+     "start": 8.83,
+     "end": 9.09
+    },
+    {
+     "w": "on",
+     "start": 9.09,
+     "end": 9.27
+    },
+    {
+     "w": "their",
+     "start": 9.27,
+     "end": 9.41
+    },
+    {
+     "w": "keyring.",
+     "start": 9.41,
+     "end": 9.87
+    },
+    {
+     "w": "Brass.",
+     "start": 10.67,
+     "end": 10.67
+    },
+    {
+     "w": "Tagged",
+     "start": 11.47,
+     "end": 11.65
+    },
+    {
+     "w": "*Spare.*",
+     "start": 11.65,
+     "end": 12.17
+    }
+   ]
+  },
+  {
+   "scene": "s3",
+   "text": "The town group chat went crazy. Nobody's key fit *their own door.*",
+   "voice": "n",
+   "start": 12.87,
+   "end": 16.68,
+   "words": [
+    {
+     "w": "The",
+     "start": 12.87,
+     "end": 12.97
+    },
+    {
+     "w": "town",
+     "start": 12.97,
+     "end": 13.23
+    },
+    {
+     "w": "group",
+     "start": 13.23,
+     "end": 13.53
+    },
+    {
+     "w": "chat",
+     "start": 13.53,
+     "end": 13.81
+    },
+    {
+     "w": "went",
+     "start": 13.81,
+     "end": 14.01
+    },
+    {
+     "w": "crazy.",
+     "start": 14.01,
+     "end": 14.53
+    },
+    {
+     "w": "Nobody's",
+     "start": 15.09,
+     "end": 15.57
+    },
+    {
+     "w": "key",
+     "start": 15.57,
+     "end": 15.79
+    },
+    {
+     "w": "fit",
+     "start": 15.79,
+     "end": 15.99
+    },
+    {
+     "w": "*their",
+     "start": 15.99,
+     "end": 16.17
+    },
+    {
+     "w": "own",
+     "start": 16.17,
+     "end": 16.35
+    },
+    {
+     "w": "door.*",
+     "start": 16.35,
+     "end": 16.63
+    }
+   ]
+  },
+  {
+   "scene": "s4",
+   "text": "Then Mrs. Hale from next door tried hers on mine. *It turned.*",
+   "voice": "n",
+   "start": 17.09,
+   "end": 20.54,
+   "words": [
+    {
+     "w": "Then",
+     "start": 17.09,
+     "end": 17.25
+    },
+    {
+     "w": "Mrs.",
+     "start": 17.25,
+     "end": 17.53
+    },
+    {
+     "w": "Hale",
+     "start": 17.79,
+     "end": 17.81
+    },
+    {
+     "w": "from",
+     "start": 17.81,
+     "end": 18.03
+    },
+    {
+     "w": "next",
+     "start": 18.03,
+     "end": 18.27
+    },
+    {
+     "w": "door",
+     "start": 18.27,
+     "end": 18.51
+    },
+    {
+     "w": "tried",
+     "start": 18.51,
+     "end": 18.83
+    },
+    {
+     "w": "hers",
+     "start": 18.83,
+     "end": 19.09
+    },
+    {
+     "w": "on",
+     "start": 19.09,
+     "end": 19.33
+    },
+    {
+     "w": "mine.",
+     "start": 19.33,
+     "end": 19.61
+    },
+    {
+     "w": "*It",
+     "start": 19.95,
+     "end": 20.19
+    },
+    {
+     "w": "turned.*",
+     "start": 20.19,
+     "end": 20.53
+    }
+   ]
+  },
+  {
+   "scene": "s5",
+   "text": "Under my doormat, I found a note from the last owner.",
+   "voice": "n",
+   "start": 21.17,
+   "end": 23.71,
+   "words": [
+    {
+     "w": "Under",
+     "start": 21.17,
+     "end": 21.33
+    },
+    {
+     "w": "my",
+     "start": 21.33,
+     "end": 21.53
+    },
+    {
+     "w": "doormat,",
+     "start": 21.53,
+     "end": 21.97
+    },
+    {
+     "w": "I",
+     "start": 22.15,
+     "end": 22.29
+    },
+    {
+     "w": "found",
+     "start": 22.29,
+     "end": 22.43
+    },
+    {
+     "w": "a",
+     "start": 22.43,
+     "end": 22.69
+    },
+    {
+     "w": "note",
+     "start": 22.69,
+     "end": 22.79
+    },
+    {
+     "w": "from",
+     "start": 22.79,
+     "end": 23.01
+    },
+    {
+     "w": "the",
+     "start": 23.01,
+     "end": 23.13
+    },
+    {
+     "w": "last",
+     "start": 23.13,
+     "end": 23.37
+    },
+    {
+     "w": "owner.",
+     "start": 23.37,
+     "end": 23.69
+    }
+   ]
+  },
+  {
+   "scene": "s5",
+   "text": "One. Change the locks *every year.*",
+   "voice": "n",
+   "start": 24.29,
+   "end": 26.53,
+   "words": [
+    {
+     "w": "One.",
+     "start": 24.29,
+     "end": 24.29
+    },
+    {
+     "w": "Change",
+     "start": 24.69,
+     "end": 25.21
+    },
+    {
+     "w": "the",
+     "start": 25.21,
+     "end": 25.53
+    },
+    {
+     "w": "locks",
+     "start": 25.53,
+     "end": 25.75
+    },
+    {
+     "w": "*every",
+     "start": 25.75,
+     "end": 26.21
+    },
+    {
+     "w": "year.*",
+     "start": 26.21,
+     "end": 26.53
+    }
+   ]
+  },
+  {
+   "scene": "s5",
+   "text": "Two. Never answer a knock *after midnight.*",
+   "voice": "n",
+   "start": 27.01,
+   "end": 29.52,
+   "words": [
+    {
+     "w": "Two.",
+     "start": 27.17,
+     "end": 27.22
+    },
+    {
+     "w": "Never",
+     "start": 27.45,
+     "end": 27.97
+    },
+    {
+     "w": "answer",
+     "start": 27.97,
+     "end": 28.43
+    },
+    {
+     "w": "a",
+     "start": 28.43,
+     "end": 28.59
+    },
+    {
+     "w": "knock",
+     "start": 28.59,
+     "end": 28.83
+    },
+    {
+     "w": "*after",
+     "start": 28.83,
+     "end": 29.13
+    },
+    {
+     "w": "midnight.*",
+     "start": 29.13,
+     "end": 29.51
+    }
+   ]
+  },
+  {
+   "scene": "s5",
+   "text": "Three. If they all get keys... *don't be home.*",
+   "voice": "n",
+   "start": 30.1,
+   "end": 33.06,
+   "words": [
+    {
+     "w": "Three.",
+     "start": 30.1,
+     "end": 30.33
+    },
+    {
+     "w": "If",
+     "start": 30.75,
+     "end": 30.89
+    },
+    {
+     "w": "they",
+     "start": 30.89,
+     "end": 31.03
+    },
+    {
+     "w": "all",
+     "start": 31.03,
+     "end": 31.19
+    },
+    {
+     "w": "get",
+     "start": 31.19,
+     "end": 31.39
+    },
+    {
+     "w": "keys...",
+     "start": 31.39,
+     "end": 31.75
+    },
+    {
+     "w": "*don't",
+     "start": 32.43,
+     "end": 32.63
+    },
+    {
+     "w": "be",
+     "start": 32.63,
+     "end": 32.79
+    },
+    {
+     "w": "home.*",
+     "start": 32.79,
+     "end": 33.06
+    }
+   ]
+  },
+  {
+   "scene": "s6",
+   "text": "I never changed the locks. I moved in *one year ago tonight.*",
+   "voice": "n",
+   "start": 33.8,
+   "end": 37.14,
+   "words": [
+    {
+     "w": "I",
+     "start": 33.81,
+     "end": 33.89
+    },
+    {
+     "w": "never",
+     "start": 33.89,
+     "end": 34.15
+    },
+    {
+     "w": "changed",
+     "start": 34.15,
+     "end": 34.47
+    },
+    {
+     "w": "the",
+     "start": 34.47,
+     "end": 34.67
+    },
+    {
+     "w": "locks.",
+     "start": 34.67,
+     "end": 34.89
+    },
+    {
+     "w": "I",
+     "start": 35.47,
+     "end": 35.59
+    },
+    {
+     "w": "moved",
+     "start": 35.59,
+     "end": 35.77
+    },
+    {
+     "w": "in",
+     "start": 35.77,
+     "end": 36.05
+    },
+    {
+     "w": "*one",
+     "start": 36.05,
+     "end": 36.29
+    },
+    {
+     "w": "year",
+     "start": 36.29,
+     "end": 36.53
+    },
+    {
+     "w": "ago",
+     "start": 36.53,
+     "end": 36.79
+    },
+    {
+     "w": "tonight.*",
+     "start": 36.79,
+     "end": 37.14
+    }
+   ]
+  },
+  {
+   "scene": "s7",
+   "text": "At midnight, the knocking started. Not loud. *Polite.* One neighbor at a time.",
+   "voice": "n",
+   "start": 37.74,
+   "end": 42.47,
+   "words": [
+    {
+     "w": "At",
+     "start": 37.74,
+     "end": 37.87
+    },
+    {
+     "w": "midnight,",
+     "start": 37.87,
+     "end": 38.25
+    },
+    {
+     "w": "the",
+     "start": 38.55,
+     "end": 38.65
+    },
+    {
+     "w": "knocking",
+     "start": 38.65,
+     "end": 38.95
+    },
+    {
+     "w": "started.",
+     "start": 38.95,
+     "end": 39.39
+    },
+    {
+     "w": "Not",
+     "start": 39.79,
+     "end": 39.99
+    },
+    {
+     "w": "loud.",
+     "start": 39.99,
+     "end": 40.33
+    },
+    {
+     "w": "*Polite.*",
+     "start": 40.69,
+     "end": 40.99
+    },
+    {
+     "w": "One",
+     "start": 41.45,
+     "end": 41.63
+    },
+    {
+     "w": "neighbor",
+     "start": 41.63,
+     "end": 41.85
+    },
+    {
+     "w": "at",
+     "start": 41.85,
+     "end": 42.09
+    },
+    {
+     "w": "a",
+     "start": 42.09,
+     "end": 42.21
+    },
+    {
+     "w": "time.",
+     "start": 42.21,
+     "end": 42.47
+    }
+   ]
+  },
+  {
+   "scene": "s8",
+   "text": "Each one says, \"I just want to *check on you.*\" Then they turn the key.",
+   "voice": "n",
+   "start": 42.93,
+   "end": 46.67,
+   "words": [
+    {
+     "w": "Each",
+     "start": 42.93,
+     "end": 43.07
+    },
+    {
+     "w": "one",
+     "start": 43.07,
+     "end": 43.31
+    },
+    {
+     "w": "says,",
+     "start": 43.31,
+     "end": 43.59
+    },
+    {
+     "w": "\"I",
+     "start": 43.91,
+     "end": 44.11
+    },
+    {
+     "w": "just",
+     "start": 44.11,
+     "end": 44.25
+    },
+    {
+     "w": "want",
+     "start": 44.31,
+     "end": 44.36
+    },
+    {
+     "w": "to",
+     "start": 44.37,
+     "end": 44.42
+    },
+    {
+     "w": "*check",
+     "start": 44.43,
+     "end": 44.69
+    },
+    {
+     "w": "on",
+     "start": 44.69,
+     "end": 44.91
+    },
+    {
+     "w": "you.*\"",
+     "start": 44.91,
+     "end": 45.13
+    },
+    {
+     "w": "Then",
+     "start": 45.45,
+     "end": 45.71
+    },
+    {
+     "w": "they",
+     "start": 45.71,
+     "end": 46.03
+    },
+    {
+     "w": "turn",
+     "start": 46.03,
+     "end": 46.23
+    },
+    {
+     "w": "the",
+     "start": 46.23,
+     "end": 46.41
+    },
+    {
+     "w": "key.",
+     "start": 46.41,
+     "end": 46.65
+    }
+   ]
+  },
+  {
+   "scene": "s9",
+   "text": "The deadbolt's gone. *The chain is holding.* Barely.",
+   "voice": "n",
+   "start": 47.14,
+   "end": 50.08,
+   "words": [
+    {
+     "w": "The",
+     "start": 47.14,
+     "end": 47.23
+    },
+    {
+     "w": "deadbolt's",
+     "start": 47.23,
+     "end": 47.77
+    },
+    {
+     "w": "gone.",
+     "start": 47.77,
+     "end": 48.05
+    },
+    {
+     "w": "*The",
+     "start": 48.43,
+     "end": 48.57
+    },
+    {
+     "w": "chain",
+     "start": 48.57,
+     "end": 48.87
+    },
+    {
+     "w": "is",
+     "start": 48.87,
+     "end": 49.05
+    },
+    {
+     "w": "holding.*",
+     "start": 49.05,
+     "end": 49.47
+    },
+    {
+     "w": "Barely.",
+     "start": 49.77,
+     "end": 50.05
+    }
+   ]
+  },
+  {
+   "scene": "s10",
+   "text": "Through the gap, I read the tag on Mrs. Hale's key. It doesn't say Spare. It says *Replacement.*",
+   "voice": "n",
+   "start": 50.69,
+   "end": 56.41,
+   "words": [
+    {
+     "w": "Through",
+     "start": 50.69,
+     "end": 50.83
+    },
+    {
+     "w": "the",
+     "start": 50.83,
+     "end": 50.99
+    },
+    {
+     "w": "gap,",
+     "start": 50.99,
+     "end": 51.25
+    },
+    {
+     "w": "I",
+     "start": 51.49,
+     "end": 51.55
+    },
+    {
+     "w": "read",
+     "start": 51.55,
+     "end": 51.71
+    },
+    {
+     "w": "the",
+     "start": 51.71,
+     "end": 51.87
+    },
+    {
+     "w": "tag",
+     "start": 51.87,
+     "end": 52.19
+    },
+    {
+     "w": "on",
+     "start": 52.19,
+     "end": 52.35
+    },
+    {
+     "w": "Mrs.",
+     "start": 52.35,
+     "end": 52.57
+    },
+    {
+     "w": "Hale's",
+     "start": 52.81,
+     "end": 53.01
+    },
+    {
+     "w": "key.",
+     "start": 53.01,
+     "end": 53.27
+    },
+    {
+     "w": "It",
+     "start": 53.65,
+     "end": 53.81
+    },
+    {
+     "w": "doesn't",
+     "start": 53.81,
+     "end": 54.09
+    },
+    {
+     "w": "say",
+     "start": 54.09,
+     "end": 54.29
+    },
+    {
+     "w": "Spare.",
+     "start": 54.29,
+     "end": 54.75
+    },
+    {
+     "w": "It",
+     "start": 55.13,
+     "end": 55.25
+    },
+    {
+     "w": "says",
+     "start": 55.25,
+     "end": 55.61
+    },
+    {
+     "w": "*Replacement.*",
+     "start": 55.61,
+     "end": 56.19
+    }
+   ]
+  },
+  {
+   "scene": "s11",
+   "text": "Then, upstairs, my bedroom door opened. Someone started down the stairs, humming... *in my voice.*",
+   "voice": "n",
+   "start": 56.94,
+   "end": 63.28,
+   "words": [
+    {
+     "w": "Then,",
+     "start": 56.94,
+     "end": 57.23
+    },
+    {
+     "w": "upstairs,",
+     "start": 57.23,
+     "end": 57.83
+    },
+    {
+     "w": "my",
+     "start": 58.21,
+     "end": 58.37
+    },
+    {
+     "w": "bedroom",
+     "start": 58.37,
+     "end": 58.63
+    },
+    {
+     "w": "door",
+     "start": 58.63,
+     "end": 58.99
+    },
+    {
+     "w": "opened.",
+     "start": 58.99,
+     "end": 59.37
+    },
+    {
+     "w": "Someone",
+     "start": 59.37,
+     "end": 60.05
+    },
+    {
+     "w": "started",
+     "start": 60.05,
+     "end": 60.43
+    },
+    {
+     "w": "down",
+     "start": 60.43,
+     "end": 60.73
+    },
+    {
+     "w": "the",
+     "start": 60.73,
+     "end": 60.89
+    },
+    {
+     "w": "stairs,",
+     "start": 60.89,
+     "end": 61.35
+    },
+    {
+     "w": "humming...",
+     "start": 61.57,
+     "end": 61.85
+    },
+    {
+     "w": "*in",
+     "start": 61.85,
+     "end": 62.49
+    },
+    {
+     "w": "my",
+     "start": 62.49,
+     "end": 62.73
+    },
+    {
+     "w": "voice.*",
+     "start": 62.73,
+     "end": 63.23
+    }
+   ]
+  },
+  {
+   "scene": "s12",
+   "text": "Forty keys in front of me. Footsteps behind me. Do I open the door... *or turn around?*",
+   "voice": "n",
+   "start": 63.92,
+   "end": 69.3,
+   "words": [
+    {
+     "w": "Forty",
+     "start": 63.92,
+     "end": 64.13
+    },
+    {
+     "w": "keys",
+     "start": 64.13,
+     "end": 64.47
+    },
+    {
+     "w": "in",
+     "start": 64.47,
+     "end": 64.71
+    },
+    {
+     "w": "front",
+     "start": 64.71,
+     "end": 64.89
+    },
+    {
+     "w": "of",
+     "start": 64.89,
+     "end": 65.01
+    },
+    {
+     "w": "me.",
+     "start": 65.01,
+     "end": 65.27
+    },
+    {
+     "w": "Footsteps",
+     "start": 65.65,
+     "end": 65.93
+    },
+    {
+     "w": "behind",
+     "start": 65.93,
+     "end": 66.49
+    },
+    {
+     "w": "me.",
+     "start": 66.49,
+     "end": 66.83
+    },
+    {
+     "w": "Do",
+     "start": 67.19,
+     "end": 67.27
+    },
+    {
+     "w": "I",
+     "start": 67.27,
+     "end": 67.39
+    },
+    {
+     "w": "open",
+     "start": 67.39,
+     "end": 67.55
+    },
+    {
+     "w": "the",
+     "start": 67.55,
+     "end": 67.75
+    },
+    {
+     "w": "door...",
+     "start": 67.75,
+     "end": 67.99
+    },
+    {
+     "w": "*or",
+     "start": 67.99,
+     "end": 68.59
+    },
+    {
+     "w": "turn",
+     "start": 68.59,
+     "end": 68.81
+    },
+    {
+     "w": "around?*",
+     "start": 68.81,
+     "end": 69.17
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "start": 0,
+   "end": 5.49
+  },
+  {
+   "id": "s2",
+   "start": 5.54,
+   "end": 12.82
+  },
+  {
+   "id": "s3",
+   "start": 12.87,
+   "end": 17.04
+  },
+  {
+   "id": "s4",
+   "start": 17.09,
+   "end": 21.12
+  },
+  {
+   "id": "s5",
+   "start": 21.17,
+   "end": 33.75
+  },
+  {
+   "id": "s6",
+   "start": 33.8,
+   "end": 37.69
+  },
+  {
+   "id": "s7",
+   "start": 37.74,
+   "end": 42.88
+  },
+  {
+   "id": "s8",
+   "start": 42.93,
+   "end": 47.09
+  },
+  {
+   "id": "s9",
+   "start": 47.14,
+   "end": 50.64
+  },
+  {
+   "id": "s10",
+   "start": 50.69,
+   "end": 56.89
+  },
+  {
+   "id": "s11",
+   "start": 56.94,
+   "end": 63.87
+  },
+  {
+   "id": "s12",
+   "start": 63.92,
+   "end": 73.3
+  }
+ ]
+}
