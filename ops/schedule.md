@@ -25,6 +25,7 @@ TikTok + Instagram Reels unless noted (YouTube has its own table below). Metrico
 - 2026-11-27: unblocked. ElevenLabs credits are back (monthly reset; head-older 1,217 + sailing-stones 1,260 = 2,477 credits used; usage tool still needs the connector reconnected to read the balance). Speko balance $9.19 (unused). Calendar was empty Nov 21–27; filled Nov 27 10:00 + 18:00. Open from Nov 28.
 - 2026-11-28: ElevenLabs OK (shaking-in-8 1,299 + letters-home 1,247 = 2,546 credits; usage tool still needs the connector reconnected). Speko $9.19 (unused). Filled Nov 28 10:00 + 18:00; open from Nov 29.
 - 2026-11-29: ElevenLabs OK (yule-cat 1,093 + mars-sound 1,230 = 2,323 credits; usage tool still needs the connector reconnected). Speko $9.19 (unused). Filled Nov 29 10:00 + 18:00; open from Nov 30.
+- 2026-11-30: ElevenLabs OK (spare-key 1,054 + station-13 1,168 = 2,222 credits). Speko unused. Calendar was empty; filled Nov 30 10:00 + 18:00; open from Dec 1.
 
 ## On hold (don't schedule)
 - rizz-x2: the owner wants a crazier, effects-heavy opening and is sending his own audio. Its Nov 7 10:00 posts are Metricool **drafts** (410471371 TikTok/IG, 410471383 YouTube) and won't publish. The slot now has lady-midday (Oct 30).
@@ -100,6 +101,8 @@ TikTok + Instagram Reels unless noted (YouTube has its own table below). Metrico
 | 2026-11-28 | 18:00 | shaking-in-8 | v2 (Shaking in 8), 1:28 | 445338152 |
 | 2026-11-29 | 10:00 | mars-sound | v2 explainer (Two Speeds of Sound), 1:27 | 446301549 |
 | 2026-11-29 | 18:00 | yule-cat | v2 myth (Out for Delivery, Yule Cat), 1:21 | 446298181 |
+| 2026-11-30 | 10:00 | spare-key | v2 fictional high concept (Spare Key), 1:13 | 447529268 |
+| 2026-11-30 | 18:00 | station-13 | v2 real thing (Station 13, hospital pneumatic tubes), 1:29 | 447540374 |
 
 ## YouTube (Universe Settings, @Universe.Settings)
 YouTube-only Shorts posts, separate from the TikTok/Instagram posts. They follow the same slots, except:
@@ -175,6 +178,8 @@ New videos: one YouTube post at the same slot as the TikTok/Instagram post.
 | 2026-11-28 | 18:00 | shaking-in-8 |  | 445338171 |
 | 2026-11-29 | 10:00 | mars-sound | Short, SCIENCE_TECHNOLOGY | 446301556 |
 | 2026-11-29 | 18:00 | yule-cat |  | 446298271 |
+| 2026-11-30 | 10:00 | spare-key |  | 447529464 |
+| 2026-11-30 | 18:00 | station-13 |  | 447540393 |
 
 ## Not auto-posted (the owner posts these by hand with a poll)
 - 2-7-seconds (pt. 1) + 2-7-seconds-pt2-A / -B
