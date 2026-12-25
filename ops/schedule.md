@@ -48,6 +48,7 @@ TikTok + Instagram Reels unless noted (YouTube has its own table below). Metrico
 - 2026-12-21: still blocked (21st day). ElevenLabs estimate for five-stars fine (1,096 credits) but generation refused ("workspace is out of credits"; nothing charged; usage tool still needs the connector reconnected). Speko still 402 for ElevenLabs voices (balance $9.19 free credit; one $5+ top-up unlocks it). No video made. five-stars and mortality-mode are still scripted and ready to voice. Metricool calendar empty Dec 21 to Jan 4.
 - 2026-12-22: still blocked (22nd day). ElevenLabs estimate for five-stars fine (975 credits) but generation refused ("workspace is out of credits"; nothing charged; usage tool still needs the connector reconnected). Speko still 402 for ElevenLabs voices (balance $9.19 free credit; one $5+ top-up unlocks it). No video made. five-stars and mortality-mode are still scripted and ready to voice. Metricool calendar empty Dec 22 to Jan 5.
 - 2026-12-23: still blocked (23rd day). ElevenLabs estimate for a test line fine (140 credits) but five-stars generation refused ("workspace is out of credits"; nothing charged; usage tool still needs the connector reconnected). Speko still 402 for ElevenLabs voices (balance $9.19 free credit; one $5+ top-up unlocks it). No video made. five-stars and mortality-mode are still scripted and ready to voice. Metricool calendar empty Dec 23 to Jan 6.
+- 2026-12-25: unblocked. ElevenLabs quota is 40,000 again (911 used before this run); five-stars 548 + mortality-mode 603 = 1,151 credits. Speko $9.19 (unused). Calendar was empty; filled Dec 25 10:00 + 18:00; open from Dec 26.
 
 ## On hold (don't schedule)
 - rizz-x2: the owner wants a crazier, effects-heavy opening and is sending his own audio. Its Nov 7 10:00 posts are Metricool **drafts** (410471371 TikTok/IG, 410471383 YouTube) and won't publish. The slot now has lady-midday (Oct 30).
@@ -125,6 +126,8 @@ TikTok + Instagram Reels unless noted (YouTube has its own table below). Metrico
 | 2026-11-29 | 18:00 | yule-cat | v2 myth (Out for Delivery, Yule Cat), 1:21 | 446298181 |
 | 2026-11-30 | 10:00 | spare-key | v2 fictional high concept (Spare Key), 1:13 | 447529268 |
 | 2026-11-30 | 18:00 | station-13 | v2 real thing (Station 13, hospital pneumatic tubes), 1:29 | 447540374 |
+| 2026-12-25 | 10:00 | five-stars | v2 fictional high concept (Five Stars), 1:18 | 485423761 |
+| 2026-12-25 | 18:00 | mortality-mode | v2 real thing (Mortality Mode, wolf radio collars), 1:26 | 485421549 |
 
 ## YouTube (Universe Settings, @Universe.Settings)
 YouTube-only Shorts posts, separate from the TikTok/Instagram posts. They follow the same slots, except:
@@ -202,6 +205,8 @@ New videos: one YouTube post at the same slot as the TikTok/Instagram post.
 | 2026-11-29 | 18:00 | yule-cat |  | 446298271 |
 | 2026-11-30 | 10:00 | spare-key |  | 447529464 |
 | 2026-11-30 | 18:00 | station-13 |  | 447540393 |
+| 2026-12-25 | 10:00 | five-stars |  | 485423766 |
+| 2026-12-25 | 18:00 | mortality-mode |  | 485421560 |
 
 ## Not auto-posted (the owner posts these by hand with a poll)
 - 2-7-seconds (pt. 1) + 2-7-seconds-pt2-A / -B

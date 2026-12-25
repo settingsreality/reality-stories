@@ -1,0 +1,1307 @@
+{
+ "total": 85.97,
+ "lines": [
+  {
+   "scene": "s1",
+   "text": "The beeping is right outside my cabin door. It's Wolf 7's collar. *Wolf 7 died three years ago.*",
+   "voice": "n",
+   "start": 0.17,
+   "end": 7.26,
+   "words": [
+    {
+     "w": "The",
+     "start": 0.17,
+     "end": 0.27
+    },
+    {
+     "w": "beeping",
+     "start": 0.27,
+     "end": 0.65
+    },
+    {
+     "w": "is",
+     "start": 0.65,
+     "end": 0.87
+    },
+    {
+     "w": "right",
+     "start": 0.87,
+     "end": 1.17
+    },
+    {
+     "w": "outside",
+     "start": 1.17,
+     "end": 1.55
+    },
+    {
+     "w": "my",
+     "start": 1.55,
+     "end": 1.77
+    },
+    {
+     "w": "cabin",
+     "start": 1.77,
+     "end": 2.09
+    },
+    {
+     "w": "door.",
+     "start": 2.09,
+     "end": 2.45
+    },
+    {
+     "w": "It's",
+     "start": 3.15,
+     "end": 3.35
+    },
+    {
+     "w": "Wolf",
+     "start": 3.35,
+     "end": 3.45
+    },
+    {
+     "w": "7's",
+     "start": 3.45,
+     "end": 4.07
+    },
+    {
+     "w": "collar.",
+     "start": 4.07,
+     "end": 4.21
+    },
+    {
+     "w": "*Wolf",
+     "start": 5.39,
+     "end": 5.57
+    },
+    {
+     "w": "7",
+     "start": 5.57,
+     "end": 5.97
+    },
+    {
+     "w": "died",
+     "start": 5.97,
+     "end": 6.29
+    },
+    {
+     "w": "three",
+     "start": 6.29,
+     "end": 6.69
+    },
+    {
+     "w": "years",
+     "start": 6.69,
+     "end": 6.97
+    },
+    {
+     "w": "ago.*",
+     "start": 6.97,
+     "end": 7.26
+    }
+   ]
+  },
+  {
+   "scene": "s2",
+   "text": "I track wolves in the Montana backcountry. Every wolf wears a radio collar that *beeps on its own channel.*",
+   "voice": "n",
+   "start": 8.07,
+   "end": 13.77,
+   "words": [
+    {
+     "w": "I",
+     "start": 8.07,
+     "end": 8.17
+    },
+    {
+     "w": "track",
+     "start": 8.17,
+     "end": 8.43
+    },
+    {
+     "w": "wolves",
+     "start": 8.43,
+     "end": 8.75
+    },
+    {
+     "w": "in",
+     "start": 8.75,
+     "end": 8.97
+    },
+    {
+     "w": "the",
+     "start": 8.97,
+     "end": 9.07
+    },
+    {
+     "w": "Montana",
+     "start": 9.07,
+     "end": 9.41
+    },
+    {
+     "w": "backcountry.",
+     "start": 9.41,
+     "end": 10.09
+    },
+    {
+     "w": "Every",
+     "start": 10.73,
+     "end": 10.99
+    },
+    {
+     "w": "wolf",
+     "start": 10.99,
+     "end": 11.27
+    },
+    {
+     "w": "wears",
+     "start": 11.27,
+     "end": 11.51
+    },
+    {
+     "w": "a",
+     "start": 11.51,
+     "end": 11.69
+    },
+    {
+     "w": "radio",
+     "start": 11.69,
+     "end": 12.05
+    },
+    {
+     "w": "collar",
+     "start": 12.05,
+     "end": 12.39
+    },
+    {
+     "w": "that",
+     "start": 12.39,
+     "end": 12.65
+    },
+    {
+     "w": "*beeps",
+     "start": 12.65,
+     "end": 12.93
+    },
+    {
+     "w": "on",
+     "start": 12.93,
+     "end": 13.09
+    },
+    {
+     "w": "its",
+     "start": 13.09,
+     "end": 13.23
+    },
+    {
+     "w": "own",
+     "start": 13.23,
+     "end": 13.41
+    },
+    {
+     "w": "channel.*",
+     "start": 13.41,
+     "end": 13.77
+    }
+   ]
+  },
+  {
+   "scene": "s3",
+   "text": "Slow beeps mean it's moving. If it lies still for hours, the beeps *double.* That's *mortality mode.*",
+   "voice": "n",
+   "start": 14.29,
+   "end": 20.32,
+   "words": [
+    {
+     "w": "Slow",
+     "start": 14.55,
+     "end": 14.59
+    },
+    {
+     "w": "beeps",
+     "start": 14.59,
+     "end": 14.95
+    },
+    {
+     "w": "mean",
+     "start": 14.95,
+     "end": 15.17
+    },
+    {
+     "w": "it's",
+     "start": 15.17,
+     "end": 15.37
+    },
+    {
+     "w": "moving.",
+     "start": 15.37,
+     "end": 15.71
+    },
+    {
+     "w": "If",
+     "start": 16.19,
+     "end": 16.35
+    },
+    {
+     "w": "it",
+     "start": 16.35,
+     "end": 16.45
+    },
+    {
+     "w": "lies",
+     "start": 16.45,
+     "end": 16.67
+    },
+    {
+     "w": "still",
+     "start": 16.67,
+     "end": 16.97
+    },
+    {
+     "w": "for",
+     "start": 16.97,
+     "end": 17.17
+    },
+    {
+     "w": "hours,",
+     "start": 17.17,
+     "end": 17.63
+    },
+    {
+     "w": "the",
+     "start": 17.99,
+     "end": 18.03
+    },
+    {
+     "w": "beeps",
+     "start": 18.03,
+     "end": 18.25
+    },
+    {
+     "w": "*double.*",
+     "start": 18.25,
+     "end": 18.59
+    },
+    {
+     "w": "That's",
+     "start": 19.15,
+     "end": 19.53
+    },
+    {
+     "w": "*mortality",
+     "start": 19.53,
+     "end": 19.89
+    },
+    {
+     "w": "mode.*",
+     "start": 19.89,
+     "end": 20.32
+    }
+   ]
+  },
+  {
+   "scene": "s4",
+   "text": "Wolf 7's collar has beeped double-time from the bottom of a ravine *since 2023.*",
+   "voice": "n",
+   "start": 21.0,
+   "end": 25.56,
+   "words": [
+    {
+     "w": "Wolf",
+     "start": 21.03,
+     "end": 21.17
+    },
+    {
+     "w": "7's",
+     "start": 21.17,
+     "end": 21.63
+    },
+    {
+     "w": "collar",
+     "start": 21.63,
+     "end": 21.97
+    },
+    {
+     "w": "has",
+     "start": 21.97,
+     "end": 22.19
+    },
+    {
+     "w": "beeped",
+     "start": 22.19,
+     "end": 22.63
+    },
+    {
+     "w": "double-time",
+     "start": 22.63,
+     "end": 22.79
+    },
+    {
+     "w": "from",
+     "start": 22.79,
+     "end": 23.11
+    },
+    {
+     "w": "the",
+     "start": 23.11,
+     "end": 23.31
+    },
+    {
+     "w": "bottom",
+     "start": 23.31,
+     "end": 23.45
+    },
+    {
+     "w": "of",
+     "start": 23.45,
+     "end": 23.67
+    },
+    {
+     "w": "a",
+     "start": 23.67,
+     "end": 23.85
+    },
+    {
+     "w": "ravine",
+     "start": 23.85,
+     "end": 23.99
+    },
+    {
+     "w": "*since",
+     "start": 23.99,
+     "end": 24.35
+    },
+    {
+     "w": "2023.*",
+     "start": 24.35,
+     "end": 24.59
+    }
+   ]
+  },
+  {
+   "scene": "s5",
+   "text": "Tonight, at dusk... *it slowed down.*",
+   "voice": "n",
+   "start": 25.59,
+   "end": 28.86,
+   "words": [
+    {
+     "w": "Tonight,",
+     "start": 25.59,
+     "end": 26.53
+    },
+    {
+     "w": "at",
+     "start": 26.87,
+     "end": 27.07
+    },
+    {
+     "w": "dusk...",
+     "start": 27.07,
+     "end": 27.41
+    },
+    {
+     "w": "*it",
+     "start": 28.11,
+     "end": 28.21
+    },
+    {
+     "w": "slowed",
+     "start": 28.21,
+     "end": 28.47
+    },
+    {
+     "w": "down.*",
+     "start": 28.47,
+     "end": 28.86
+    }
+   ]
+  },
+  {
+   "scene": "s6",
+   "text": "My boss, Dana, wrote three rules inside the receiver lid.",
+   "voice": "n",
+   "start": 29.73,
+   "end": 32.96,
+   "words": [
+    {
+     "w": "My",
+     "start": 29.73,
+     "end": 29.87
+    },
+    {
+     "w": "boss,",
+     "start": 29.87,
+     "end": 30.21
+    },
+    {
+     "w": "Dana,",
+     "start": 30.55,
+     "end": 30.59
+    },
+    {
+     "w": "wrote",
+     "start": 30.75,
+     "end": 31.07
+    },
+    {
+     "w": "three",
+     "start": 31.07,
+     "end": 31.45
+    },
+    {
+     "w": "rules",
+     "start": 31.45,
+     "end": 31.79
+    },
+    {
+     "w": "inside",
+     "start": 31.79,
+     "end": 32.19
+    },
+    {
+     "w": "the",
+     "start": 32.19,
+     "end": 32.35
+    },
+    {
+     "w": "receiver",
+     "start": 32.35,
+     "end": 32.67
+    },
+    {
+     "w": "lid.",
+     "start": 32.67,
+     "end": 32.96
+    }
+   ]
+  },
+  {
+   "scene": "s6",
+   "text": "One. Check every collar *at dusk.*",
+   "voice": "n",
+   "start": 33.55,
+   "end": 35.82,
+   "words": [
+    {
+     "w": "One.",
+     "start": 33.65,
+     "end": 33.81
+    },
+    {
+     "w": "Check",
+     "start": 34.25,
+     "end": 34.47
+    },
+    {
+     "w": "every",
+     "start": 34.47,
+     "end": 34.95
+    },
+    {
+     "w": "collar",
+     "start": 34.95,
+     "end": 35.19
+    },
+    {
+     "w": "*at",
+     "start": 35.19,
+     "end": 35.47
+    },
+    {
+     "w": "dusk.*",
+     "start": 35.47,
+     "end": 35.82
+    }
+   ]
+  },
+  {
+   "scene": "s6",
+   "text": "Two. If a dead collar starts moving, *don't go get it.*",
+   "voice": "n",
+   "start": 36.36,
+   "end": 39.64,
+   "words": [
+    {
+     "w": "Two.",
+     "start": 36.36,
+     "end": 36.59
+    },
+    {
+     "w": "If",
+     "start": 37.03,
+     "end": 37.19
+    },
+    {
+     "w": "a",
+     "start": 37.19,
+     "end": 37.35
+    },
+    {
+     "w": "dead",
+     "start": 37.35,
+     "end": 37.55
+    },
+    {
+     "w": "collar",
+     "start": 37.55,
+     "end": 37.79
+    },
+    {
+     "w": "starts",
+     "start": 37.79,
+     "end": 38.13
+    },
+    {
+     "w": "moving,",
+     "start": 38.13,
+     "end": 38.57
+    },
+    {
+     "w": "*don't",
+     "start": 38.95,
+     "end": 39.15
+    },
+    {
+     "w": "go",
+     "start": 39.15,
+     "end": 39.33
+    },
+    {
+     "w": "get",
+     "start": 39.33,
+     "end": 39.53
+    },
+    {
+     "w": "it.*",
+     "start": 39.53,
+     "end": 39.64
+    }
+   ]
+  },
+  {
+   "scene": "s6",
+   "text": "Three. If a collar comes to you, *turn the receiver off.*",
+   "voice": "n",
+   "start": 40.23,
+   "end": 43.7,
+   "words": [
+    {
+     "w": "Three.",
+     "start": 40.23,
+     "end": 40.53
+    },
+    {
+     "w": "If",
+     "start": 40.95,
+     "end": 41.15
+    },
+    {
+     "w": "a",
+     "start": 41.15,
+     "end": 41.27
+    },
+    {
+     "w": "collar",
+     "start": 41.27,
+     "end": 41.49
+    },
+    {
+     "w": "comes",
+     "start": 41.49,
+     "end": 41.75
+    },
+    {
+     "w": "to",
+     "start": 41.75,
+     "end": 41.97
+    },
+    {
+     "w": "you,",
+     "start": 41.97,
+     "end": 42.31
+    },
+    {
+     "w": "*turn",
+     "start": 42.69,
+     "end": 42.83
+    },
+    {
+     "w": "the",
+     "start": 42.83,
+     "end": 42.99
+    },
+    {
+     "w": "receiver",
+     "start": 42.99,
+     "end": 43.33
+    },
+    {
+     "w": "off.*",
+     "start": 43.33,
+     "end": 43.7
+    }
+   ]
+  },
+  {
+   "scene": "s7",
+   "text": "The signal climbed out of the ravine. *Two miles.* One. It walked the trail *to my cabin.*",
+   "voice": "n",
+   "start": 44.75,
+   "end": 50.53,
+   "words": [
+    {
+     "w": "The",
+     "start": 44.75,
+     "end": 44.85
+    },
+    {
+     "w": "signal",
+     "start": 44.85,
+     "end": 45.19
+    },
+    {
+     "w": "climbed",
+     "start": 45.19,
+     "end": 45.57
+    },
+    {
+     "w": "out",
+     "start": 45.57,
+     "end": 45.79
+    },
+    {
+     "w": "of",
+     "start": 45.79,
+     "end": 45.91
+    },
+    {
+     "w": "the",
+     "start": 45.91,
+     "end": 46.03
+    },
+    {
+     "w": "ravine.",
+     "start": 46.03,
+     "end": 46.45
+    },
+    {
+     "w": "*Two",
+     "start": 46.95,
+     "end": 47.09
+    },
+    {
+     "w": "miles.*",
+     "start": 47.09,
+     "end": 47.45
+    },
+    {
+     "w": "One.",
+     "start": 48.15,
+     "end": 48.43
+    },
+    {
+     "w": "It",
+     "start": 48.89,
+     "end": 49.11
+    },
+    {
+     "w": "walked",
+     "start": 49.11,
+     "end": 49.35
+    },
+    {
+     "w": "the",
+     "start": 49.35,
+     "end": 49.57
+    },
+    {
+     "w": "trail",
+     "start": 49.57,
+     "end": 49.81
+    },
+    {
+     "w": "*to",
+     "start": 49.81,
+     "end": 49.99
+    },
+    {
+     "w": "my",
+     "start": 49.99,
+     "end": 50.15
+    },
+    {
+     "w": "cabin.*",
+     "start": 50.15,
+     "end": 50.49
+    }
+   ]
+  },
+  {
+   "scene": "s8",
+   "text": "I swung the antenna. *Loudest at the door.* Then it went double-time. *It stopped... right outside.*",
+   "voice": "n",
+   "start": 51.15,
+   "end": 57.54,
+   "words": [
+    {
+     "w": "I",
+     "start": 51.15,
+     "end": 51.25
+    },
+    {
+     "w": "swung",
+     "start": 51.25,
+     "end": 51.49
+    },
+    {
+     "w": "the",
+     "start": 51.49,
+     "end": 51.65
+    },
+    {
+     "w": "antenna.",
+     "start": 51.65,
+     "end": 52.11
+    },
+    {
+     "w": "*Loudest",
+     "start": 52.53,
+     "end": 52.97
+    },
+    {
+     "w": "at",
+     "start": 52.97,
+     "end": 53.11
+    },
+    {
+     "w": "the",
+     "start": 53.11,
+     "end": 53.23
+    },
+    {
+     "w": "door.*",
+     "start": 53.23,
+     "end": 53.51
+    },
+    {
+     "w": "Then",
+     "start": 53.51,
+     "end": 54.29
+    },
+    {
+     "w": "it",
+     "start": 54.45,
+     "end": 54.49
+    },
+    {
+     "w": "went",
+     "start": 54.49,
+     "end": 54.69
+    },
+    {
+     "w": "double-time.",
+     "start": 54.69,
+     "end": 54.93
+    },
+    {
+     "w": "*It",
+     "start": 54.93,
+     "end": 55.27
+    },
+    {
+     "w": "stopped...",
+     "start": 55.75,
+     "end": 55.95
+    },
+    {
+     "w": "right",
+     "start": 55.95,
+     "end": 56.31
+    },
+    {
+     "w": "outside.*",
+     "start": 56.31,
+     "end": 57.07
+    }
+   ]
+  },
+  {
+   "scene": "s9",
+   "text": "I radioed Dana. She said, \"We never collared a Wolf 7. *Seven was the tech before you.*\"",
+   "voice": "n",
+   "start": 58.56,
+   "end": 63.6,
+   "words": [
+    {
+     "w": "I",
+     "start": 58.56,
+     "end": 58.67
+    },
+    {
+     "w": "radioed",
+     "start": 58.67,
+     "end": 59.19
+    },
+    {
+     "w": "Dana.",
+     "start": 59.19,
+     "end": 59.31
+    },
+    {
+     "w": "She",
+     "start": 59.75,
+     "end": 59.97
+    },
+    {
+     "w": "said,",
+     "start": 59.97,
+     "end": 60.21
+    },
+    {
+     "w": "\"We",
+     "start": 60.57,
+     "end": 60.77
+    },
+    {
+     "w": "never",
+     "start": 60.77,
+     "end": 60.95
+    },
+    {
+     "w": "collared",
+     "start": 61.123,
+     "end": 61.173
+    },
+    {
+     "w": "a",
+     "start": 61.297,
+     "end": 61.347
+    },
+    {
+     "w": "Wolf",
+     "start": 61.47,
+     "end": 61.63
+    },
+    {
+     "w": "7.",
+     "start": 61.63,
+     "end": 61.95
+    },
+    {
+     "w": "*Seven",
+     "start": 62.29,
+     "end": 62.57
+    },
+    {
+     "w": "was",
+     "start": 62.57,
+     "end": 62.73
+    },
+    {
+     "w": "the",
+     "start": 62.73,
+     "end": 62.89
+    },
+    {
+     "w": "tech",
+     "start": 62.89,
+     "end": 63.03
+    },
+    {
+     "w": "before",
+     "start": 63.03,
+     "end": 63.35
+    },
+    {
+     "w": "you.*\"",
+     "start": 63.35,
+     "end": 63.6
+    }
+   ]
+  },
+  {
+   "scene": "s10",
+   "text": "\"He went down that ravine to get the collar back. *We number the techs, too.*\"",
+   "voice": "n",
+   "start": 64.12,
+   "end": 67.52,
+   "words": [
+    {
+     "w": "\"He",
+     "start": 64.12,
+     "end": 64.19
+    },
+    {
+     "w": "went",
+     "start": 64.19,
+     "end": 64.33
+    },
+    {
+     "w": "down",
+     "start": 64.33,
+     "end": 64.53
+    },
+    {
+     "w": "that",
+     "start": 64.53,
+     "end": 64.69
+    },
+    {
+     "w": "ravine",
+     "start": 64.69,
+     "end": 65.03
+    },
+    {
+     "w": "to",
+     "start": 65.03,
+     "end": 65.17
+    },
+    {
+     "w": "get",
+     "start": 65.17,
+     "end": 65.27
+    },
+    {
+     "w": "the",
+     "start": 65.27,
+     "end": 65.43
+    },
+    {
+     "w": "collar",
+     "start": 65.54,
+     "end": 65.59
+    },
+    {
+     "w": "back.",
+     "start": 65.65,
+     "end": 65.99
+    },
+    {
+     "w": "*We",
+     "start": 66.45,
+     "end": 66.59
+    },
+    {
+     "w": "number",
+     "start": 66.59,
+     "end": 66.71
+    },
+    {
+     "w": "the",
+     "start": 66.71,
+     "end": 66.91
+    },
+    {
+     "w": "techs,",
+     "start": 66.91,
+     "end": 67.29
+    },
+    {
+     "w": "too.*\"",
+     "start": 67.29,
+     "end": 67.47
+    }
+   ]
+  },
+  {
+   "scene": "s11",
+   "text": "Then a new channel lit up on the receiver. *Channel 8. My number.* And it's beeping from *somewhere on me.*",
+   "voice": "n",
+   "start": 68.43,
+   "end": 74.77,
+   "words": [
+    {
+     "w": "Then",
+     "start": 68.47,
+     "end": 68.69
+    },
+    {
+     "w": "a",
+     "start": 68.81,
+     "end": 69.01
+    },
+    {
+     "w": "new",
+     "start": 69.01,
+     "end": 69.21
+    },
+    {
+     "w": "channel",
+     "start": 69.21,
+     "end": 69.49
+    },
+    {
+     "w": "lit",
+     "start": 69.49,
+     "end": 69.73
+    },
+    {
+     "w": "up",
+     "start": 69.73,
+     "end": 69.87
+    },
+    {
+     "w": "on",
+     "start": 69.87,
+     "end": 69.99
+    },
+    {
+     "w": "the",
+     "start": 69.99,
+     "end": 70.07
+    },
+    {
+     "w": "receiver.",
+     "start": 70.07,
+     "end": 70.43
+    },
+    {
+     "w": "*Channel",
+     "start": 71.19,
+     "end": 71.23
+    },
+    {
+     "w": "8.",
+     "start": 71.23,
+     "end": 71.53
+    },
+    {
+     "w": "My",
+     "start": 72.03,
+     "end": 72.19
+    },
+    {
+     "w": "number.*",
+     "start": 72.19,
+     "end": 72.43
+    },
+    {
+     "w": "And",
+     "start": 72.99,
+     "end": 73.07
+    },
+    {
+     "w": "it's",
+     "start": 73.07,
+     "end": 73.25
+    },
+    {
+     "w": "beeping",
+     "start": 73.25,
+     "end": 73.61
+    },
+    {
+     "w": "from",
+     "start": 73.61,
+     "end": 73.81
+    },
+    {
+     "w": "*somewhere",
+     "start": 73.81,
+     "end": 74.23
+    },
+    {
+     "w": "on",
+     "start": 74.23,
+     "end": 74.47
+    },
+    {
+     "w": "me.*",
+     "start": 74.47,
+     "end": 74.77
+    }
+   ]
+  },
+  {
+   "scene": "s12",
+   "text": "Rule three says turn it off. But then I can't hear what's at the door. Do I *turn it off*... or *open the door?*",
+   "voice": "n",
+   "start": 75.56,
+   "end": 81.97,
+   "words": [
+    {
+     "w": "Rule",
+     "start": 75.56,
+     "end": 75.71
+    },
+    {
+     "w": "three",
+     "start": 75.71,
+     "end": 76.07
+    },
+    {
+     "w": "says",
+     "start": 76.07,
+     "end": 76.35
+    },
+    {
+     "w": "turn",
+     "start": 76.35,
+     "end": 76.63
+    },
+    {
+     "w": "it",
+     "start": 76.63,
+     "end": 76.77
+    },
+    {
+     "w": "off.",
+     "start": 76.77,
+     "end": 77.05
+    },
+    {
+     "w": "But",
+     "start": 77.43,
+     "end": 77.81
+    },
+    {
+     "w": "then",
+     "start": 77.81,
+     "end": 77.95
+    },
+    {
+     "w": "I",
+     "start": 77.95,
+     "end": 78.07
+    },
+    {
+     "w": "can't",
+     "start": 78.07,
+     "end": 78.35
+    },
+    {
+     "w": "hear",
+     "start": 78.35,
+     "end": 78.49
+    },
+    {
+     "w": "what's",
+     "start": 78.49,
+     "end": 78.75
+    },
+    {
+     "w": "at",
+     "start": 78.75,
+     "end": 78.85
+    },
+    {
+     "w": "the",
+     "start": 78.85,
+     "end": 78.97
+    },
+    {
+     "w": "door.",
+     "start": 78.97,
+     "end": 79.27
+    },
+    {
+     "w": "Do",
+     "start": 79.89,
+     "end": 79.99
+    },
+    {
+     "w": "I",
+     "start": 79.99,
+     "end": 80.13
+    },
+    {
+     "w": "*turn",
+     "start": 80.13,
+     "end": 80.29
+    },
+    {
+     "w": "it",
+     "start": 80.29,
+     "end": 80.41
+    },
+    {
+     "w": "off*...",
+     "start": 80.41,
+     "end": 80.71
+    },
+    {
+     "w": "or",
+     "start": 80.71,
+     "end": 81.33
+    },
+    {
+     "w": "*open",
+     "start": 81.33,
+     "end": 81.57
+    },
+    {
+     "w": "the",
+     "start": 81.57,
+     "end": 81.73
+    },
+    {
+     "w": "door?*",
+     "start": 81.73,
+     "end": 81.95
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "start": 0,
+   "end": 8.02
+  },
+  {
+   "id": "s2",
+   "start": 8.07,
+   "end": 14.24
+  },
+  {
+   "id": "s3",
+   "start": 14.29,
+   "end": 20.95
+  },
+  {
+   "id": "s4",
+   "start": 21.0,
+   "end": 25.54
+  },
+  {
+   "id": "s5",
+   "start": 25.59,
+   "end": 29.68
+  },
+  {
+   "id": "s6",
+   "start": 29.73,
+   "end": 44.7
+  },
+  {
+   "id": "s7",
+   "start": 44.75,
+   "end": 51.1
+  },
+  {
+   "id": "s8",
+   "start": 51.15,
+   "end": 58.51
+  },
+  {
+   "id": "s9",
+   "start": 58.56,
+   "end": 64.07
+  },
+  {
+   "id": "s10",
+   "start": 64.12,
+   "end": 68.38
+  },
+  {
+   "id": "s11",
+   "start": 68.43,
+   "end": 75.51
+  },
+  {
+   "id": "s12",
+   "start": 75.56,
+   "end": 85.97
+  }
+ ]
+}
