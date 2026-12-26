@@ -1,0 +1,1452 @@
+{
+ "total": 95.88,
+ "lines": [
+  {
+   "scene": "s1",
+   "text": "Something is sitting on my doorstep, counting the holes in a colander. *One. Two.* One. Two. For *four hours.*",
+   "voice": "n",
+   "start": 0.17,
+   "end": 9.69,
+   "words": [
+    {
+     "w": "Something",
+     "start": 0.17,
+     "end": 0.57
+    },
+    {
+     "w": "is",
+     "start": 0.57,
+     "end": 0.81
+    },
+    {
+     "w": "sitting",
+     "start": 0.81,
+     "end": 1.03
+    },
+    {
+     "w": "on",
+     "start": 1.03,
+     "end": 1.27
+    },
+    {
+     "w": "my",
+     "start": 1.27,
+     "end": 1.45
+    },
+    {
+     "w": "doorstep,",
+     "start": 1.45,
+     "end": 1.99
+    },
+    {
+     "w": "counting",
+     "start": 2.39,
+     "end": 2.71
+    },
+    {
+     "w": "the",
+     "start": 2.71,
+     "end": 2.91
+    },
+    {
+     "w": "holes",
+     "start": 2.91,
+     "end": 3.21
+    },
+    {
+     "w": "in",
+     "start": 3.21,
+     "end": 3.41
+    },
+    {
+     "w": "a",
+     "start": 3.41,
+     "end": 3.57
+    },
+    {
+     "w": "colander.",
+     "start": 3.57,
+     "end": 4.07
+    },
+    {
+     "w": "*One.",
+     "start": 4.73,
+     "end": 5.03
+    },
+    {
+     "w": "Two.*",
+     "start": 5.51,
+     "end": 5.91
+    },
+    {
+     "w": "One.",
+     "start": 6.41,
+     "end": 6.79
+    },
+    {
+     "w": "Two.",
+     "start": 7.31,
+     "end": 7.67
+    },
+    {
+     "w": "For",
+     "start": 8.31,
+     "end": 8.49
+    },
+    {
+     "w": "*four",
+     "start": 8.49,
+     "end": 8.97
+    },
+    {
+     "w": "hours.*",
+     "start": 8.97,
+     "end": 9.49
+    }
+   ]
+  },
+  {
+   "scene": "s2",
+   "text": "I'm spending the twelve days of Christmas at my Yiayia's house, in a village high in the *Greek mountains.*",
+   "voice": "n",
+   "start": 10.71,
+   "end": 15.64,
+   "words": [
+    {
+     "w": "I'm",
+     "start": 10.77,
+     "end": 10.87
+    },
+    {
+     "w": "spending",
+     "start": 10.87,
+     "end": 11.11
+    },
+    {
+     "w": "the",
+     "start": 11.11,
+     "end": 11.35
+    },
+    {
+     "w": "twelve",
+     "start": 11.35,
+     "end": 11.59
+    },
+    {
+     "w": "days",
+     "start": 11.59,
+     "end": 11.81
+    },
+    {
+     "w": "of",
+     "start": 11.81,
+     "end": 12.03
+    },
+    {
+     "w": "Christmas",
+     "start": 12.03,
+     "end": 12.33
+    },
+    {
+     "w": "at",
+     "start": 12.33,
+     "end": 12.63
+    },
+    {
+     "w": "my",
+     "start": 12.63,
+     "end": 12.79
+    },
+    {
+     "w": "Yiayia's",
+     "start": 13.03,
+     "end": 13.08
+    },
+    {
+     "w": "house,",
+     "start": 13.27,
+     "end": 13.49
+    },
+    {
+     "w": "in",
+     "start": 13.77,
+     "end": 13.89
+    },
+    {
+     "w": "a",
+     "start": 13.89,
+     "end": 14.01
+    },
+    {
+     "w": "village",
+     "start": 14.01,
+     "end": 14.27
+    },
+    {
+     "w": "high",
+     "start": 14.27,
+     "end": 14.63
+    },
+    {
+     "w": "in",
+     "start": 14.63,
+     "end": 14.79
+    },
+    {
+     "w": "the",
+     "start": 14.79,
+     "end": 14.89
+    },
+    {
+     "w": "*Greek",
+     "start": 14.89,
+     "end": 15.11
+    },
+    {
+     "w": "mountains.*",
+     "start": 15.11,
+     "end": 15.49
+    }
+   ]
+  },
+  {
+   "scene": "s3",
+   "text": "Before bed, she gave me *three rules.*",
+   "voice": "n",
+   "start": 16.27,
+   "end": 18.35,
+   "words": [
+    {
+     "w": "Before",
+     "start": 16.27,
+     "end": 16.51
+    },
+    {
+     "w": "bed,",
+     "start": 16.51,
+     "end": 16.85
+    },
+    {
+     "w": "she",
+     "start": 17.09,
+     "end": 17.21
+    },
+    {
+     "w": "gave",
+     "start": 17.21,
+     "end": 17.37
+    },
+    {
+     "w": "me",
+     "start": 17.37,
+     "end": 17.57
+    },
+    {
+     "w": "*three",
+     "start": 17.57,
+     "end": 17.83
+    },
+    {
+     "w": "rules.*",
+     "start": 17.83,
+     "end": 18.21
+    }
+   ]
+  },
+  {
+   "scene": "s4",
+   "text": "Keep the fire burning until dawn. Leave the colander on the step. And if something asks you to count, *don't.*",
+   "voice": "n",
+   "start": 18.93,
+   "end": 25.35,
+   "words": [
+    {
+     "w": "Keep",
+     "start": 18.97,
+     "end": 19.07
+    },
+    {
+     "w": "the",
+     "start": 19.07,
+     "end": 19.27
+    },
+    {
+     "w": "fire",
+     "start": 19.27,
+     "end": 19.55
+    },
+    {
+     "w": "burning",
+     "start": 19.55,
+     "end": 19.87
+    },
+    {
+     "w": "until",
+     "start": 19.87,
+     "end": 20.19
+    },
+    {
+     "w": "dawn.",
+     "start": 20.19,
+     "end": 20.53
+    },
+    {
+     "w": "Leave",
+     "start": 21.05,
+     "end": 21.27
+    },
+    {
+     "w": "the",
+     "start": 21.27,
+     "end": 21.45
+    },
+    {
+     "w": "colander",
+     "start": 21.45,
+     "end": 21.83
+    },
+    {
+     "w": "on",
+     "start": 21.83,
+     "end": 22.03
+    },
+    {
+     "w": "the",
+     "start": 22.03,
+     "end": 22.17
+    },
+    {
+     "w": "step.",
+     "start": 22.17,
+     "end": 22.47
+    },
+    {
+     "w": "And",
+     "start": 22.95,
+     "end": 23.05
+    },
+    {
+     "w": "if",
+     "start": 23.05,
+     "end": 23.17
+    },
+    {
+     "w": "something",
+     "start": 23.17,
+     "end": 23.45
+    },
+    {
+     "w": "asks",
+     "start": 23.45,
+     "end": 23.81
+    },
+    {
+     "w": "you",
+     "start": 23.81,
+     "end": 24.01
+    },
+    {
+     "w": "to",
+     "start": 24.01,
+     "end": 24.23
+    },
+    {
+     "w": "count,",
+     "start": 24.23,
+     "end": 24.51
+    },
+    {
+     "w": "*don't.*",
+     "start": 25.05,
+     "end": 25.35
+    }
+   ]
+  },
+  {
+   "scene": "s5",
+   "text": "She told me about the *kallikantzaroi.* All year they live underground, sawing at the tree that holds up *the world.*",
+   "voice": "n",
+   "start": 26.37,
+   "end": 32.69,
+   "words": [
+    {
+     "w": "She",
+     "start": 26.37,
+     "end": 26.49
+    },
+    {
+     "w": "told",
+     "start": 26.49,
+     "end": 26.69
+    },
+    {
+     "w": "me",
+     "start": 26.69,
+     "end": 26.89
+    },
+    {
+     "w": "about",
+     "start": 26.89,
+     "end": 27.11
+    },
+    {
+     "w": "the",
+     "start": 27.11,
+     "end": 27.29
+    },
+    {
+     "w": "*kallikantzaroi.*",
+     "start": 28.05,
+     "end": 28.1
+    },
+    {
+     "w": "All",
+     "start": 28.81,
+     "end": 28.97
+    },
+    {
+     "w": "year",
+     "start": 28.97,
+     "end": 29.27
+    },
+    {
+     "w": "they",
+     "start": 29.27,
+     "end": 29.51
+    },
+    {
+     "w": "live",
+     "start": 29.51,
+     "end": 29.71
+    },
+    {
+     "w": "underground,",
+     "start": 29.71,
+     "end": 30.31
+    },
+    {
+     "w": "sawing",
+     "start": 30.91,
+     "end": 31.13
+    },
+    {
+     "w": "at",
+     "start": 31.13,
+     "end": 31.25
+    },
+    {
+     "w": "the",
+     "start": 31.25,
+     "end": 31.41
+    },
+    {
+     "w": "tree",
+     "start": 31.41,
+     "end": 31.63
+    },
+    {
+     "w": "that",
+     "start": 31.63,
+     "end": 31.83
+    },
+    {
+     "w": "holds",
+     "start": 31.83,
+     "end": 32.05
+    },
+    {
+     "w": "up",
+     "start": 32.05,
+     "end": 32.23
+    },
+    {
+     "w": "*the",
+     "start": 32.23,
+     "end": 32.39
+    },
+    {
+     "w": "world.*",
+     "start": 32.39,
+     "end": 32.69
+    }
+   ]
+  },
+  {
+   "scene": "s6",
+   "text": "From Christmas to Epiphany they climb up and slip in through chimneys. They fear *fire.* And they can't count past *two,* because three is holy.",
+   "voice": "n",
+   "start": 33.37,
+   "end": 41.72,
+   "words": [
+    {
+     "w": "From",
+     "start": 33.37,
+     "end": 33.49
+    },
+    {
+     "w": "Christmas",
+     "start": 33.49,
+     "end": 33.83
+    },
+    {
+     "w": "to",
+     "start": 33.83,
+     "end": 34.15
+    },
+    {
+     "w": "Epiphany",
+     "start": 34.15,
+     "end": 34.61
+    },
+    {
+     "w": "they",
+     "start": 34.75,
+     "end": 34.87
+    },
+    {
+     "w": "climb",
+     "start": 34.87,
+     "end": 35.17
+    },
+    {
+     "w": "up",
+     "start": 35.17,
+     "end": 35.41
+    },
+    {
+     "w": "and",
+     "start": 35.41,
+     "end": 35.67
+    },
+    {
+     "w": "slip",
+     "start": 35.67,
+     "end": 35.95
+    },
+    {
+     "w": "in",
+     "start": 35.95,
+     "end": 36.17
+    },
+    {
+     "w": "through",
+     "start": 36.17,
+     "end": 36.37
+    },
+    {
+     "w": "chimneys.",
+     "start": 36.37,
+     "end": 36.77
+    },
+    {
+     "w": "They",
+     "start": 37.29,
+     "end": 37.47
+    },
+    {
+     "w": "fear",
+     "start": 37.47,
+     "end": 37.79
+    },
+    {
+     "w": "*fire.*",
+     "start": 37.79,
+     "end": 38.23
+    },
+    {
+     "w": "And",
+     "start": 38.67,
+     "end": 38.87
+    },
+    {
+     "w": "they",
+     "start": 38.87,
+     "end": 39.01
+    },
+    {
+     "w": "can't",
+     "start": 39.01,
+     "end": 39.33
+    },
+    {
+     "w": "count",
+     "start": 39.33,
+     "end": 39.51
+    },
+    {
+     "w": "past",
+     "start": 39.51,
+     "end": 39.75
+    },
+    {
+     "w": "*two,*",
+     "start": 39.75,
+     "end": 40.17
+    },
+    {
+     "w": "because",
+     "start": 40.17,
+     "end": 40.63
+    },
+    {
+     "w": "three",
+     "start": 40.63,
+     "end": 41.07
+    },
+    {
+     "w": "is",
+     "start": 41.07,
+     "end": 41.37
+    },
+    {
+     "w": "holy.",
+     "start": 41.37,
+     "end": 41.72
+    }
+   ]
+  },
+  {
+   "scene": "s7",
+   "text": "So they sit at the colander, counting holes until the sun comes up.",
+   "voice": "n",
+   "start": 42.36,
+   "end": 45.59,
+   "words": [
+    {
+     "w": "So",
+     "start": 42.36,
+     "end": 42.47
+    },
+    {
+     "w": "they",
+     "start": 42.47,
+     "end": 42.59
+    },
+    {
+     "w": "sit",
+     "start": 42.59,
+     "end": 42.81
+    },
+    {
+     "w": "at",
+     "start": 42.81,
+     "end": 42.93
+    },
+    {
+     "w": "the",
+     "start": 42.93,
+     "end": 43.07
+    },
+    {
+     "w": "colander,",
+     "start": 43.07,
+     "end": 43.51
+    },
+    {
+     "w": "counting",
+     "start": 43.77,
+     "end": 44.05
+    },
+    {
+     "w": "holes",
+     "start": 44.05,
+     "end": 44.47
+    },
+    {
+     "w": "until",
+     "start": 44.47,
+     "end": 44.79
+    },
+    {
+     "w": "the",
+     "start": 44.79,
+     "end": 44.97
+    },
+    {
+     "w": "sun",
+     "start": 44.97,
+     "end": 45.13
+    },
+    {
+     "w": "comes",
+     "start": 45.13,
+     "end": 45.39
+    },
+    {
+     "w": "up.",
+     "start": 45.39,
+     "end": 45.59
+    }
+   ]
+  },
+  {
+   "scene": "s8",
+   "text": "Ten past two in the morning, the woodpile ran out. The fire is down to *embers.*",
+   "voice": "n",
+   "start": 46.79,
+   "end": 51.25,
+   "words": [
+    {
+     "w": "Ten",
+     "start": 46.79,
+     "end": 46.97
+    },
+    {
+     "w": "past",
+     "start": 46.97,
+     "end": 47.21
+    },
+    {
+     "w": "two",
+     "start": 47.21,
+     "end": 47.49
+    },
+    {
+     "w": "in",
+     "start": 47.49,
+     "end": 47.59
+    },
+    {
+     "w": "the",
+     "start": 47.59,
+     "end": 47.71
+    },
+    {
+     "w": "morning,",
+     "start": 47.71,
+     "end": 47.99
+    },
+    {
+     "w": "the",
+     "start": 48.21,
+     "end": 48.27
+    },
+    {
+     "w": "woodpile",
+     "start": 48.49,
+     "end": 48.54
+    },
+    {
+     "w": "ran",
+     "start": 48.71,
+     "end": 48.99
+    },
+    {
+     "w": "out.",
+     "start": 48.99,
+     "end": 49.29
+    },
+    {
+     "w": "The",
+     "start": 49.79,
+     "end": 49.93
+    },
+    {
+     "w": "fire",
+     "start": 49.93,
+     "end": 50.29
+    },
+    {
+     "w": "is",
+     "start": 50.29,
+     "end": 50.45
+    },
+    {
+     "w": "down",
+     "start": 50.45,
+     "end": 50.63
+    },
+    {
+     "w": "to",
+     "start": 50.63,
+     "end": 50.81
+    },
+    {
+     "w": "*embers.*",
+     "start": 50.81,
+     "end": 51.15
+    }
+   ]
+  },
+  {
+   "scene": "s9",
+   "text": "Soot is falling into the grate. Something is *scratching* its way down the chimney.",
+   "voice": "n",
+   "start": 51.7,
+   "end": 56.28,
+   "words": [
+    {
+     "w": "Soot",
+     "start": 51.93,
+     "end": 51.99
+    },
+    {
+     "w": "is",
+     "start": 51.99,
+     "end": 52.19
+    },
+    {
+     "w": "falling",
+     "start": 52.19,
+     "end": 52.53
+    },
+    {
+     "w": "into",
+     "start": 52.53,
+     "end": 52.79
+    },
+    {
+     "w": "the",
+     "start": 52.79,
+     "end": 52.97
+    },
+    {
+     "w": "grate.",
+     "start": 52.97,
+     "end": 53.21
+    },
+    {
+     "w": "Something",
+     "start": 53.97,
+     "end": 54.27
+    },
+    {
+     "w": "is",
+     "start": 54.27,
+     "end": 54.55
+    },
+    {
+     "w": "*scratching*",
+     "start": 54.55,
+     "end": 55.05
+    },
+    {
+     "w": "its",
+     "start": 55.05,
+     "end": 55.29
+    },
+    {
+     "w": "way",
+     "start": 55.29,
+     "end": 55.53
+    },
+    {
+     "w": "down",
+     "start": 55.53,
+     "end": 55.77
+    },
+    {
+     "w": "the",
+     "start": 55.77,
+     "end": 55.91
+    },
+    {
+     "w": "chimney.",
+     "start": 55.91,
+     "end": 56.28
+    }
+   ]
+  },
+  {
+   "scene": "s10",
+   "text": "Then the counting at the door stops, and a small voice asks: *what comes after two?*",
+   "voice": "n",
+   "start": 56.96,
+   "end": 61.85,
+   "words": [
+    {
+     "w": "Then",
+     "start": 56.96,
+     "end": 57.25
+    },
+    {
+     "w": "the",
+     "start": 57.25,
+     "end": 57.51
+    },
+    {
+     "w": "counting",
+     "start": 57.51,
+     "end": 57.75
+    },
+    {
+     "w": "at",
+     "start": 57.75,
+     "end": 57.95
+    },
+    {
+     "w": "the",
+     "start": 57.95,
+     "end": 58.05
+    },
+    {
+     "w": "door",
+     "start": 58.05,
+     "end": 58.25
+    },
+    {
+     "w": "stops,",
+     "start": 58.25,
+     "end": 58.67
+    },
+    {
+     "w": "and",
+     "start": 59.17,
+     "end": 59.23
+    },
+    {
+     "w": "a",
+     "start": 59.23,
+     "end": 59.33
+    },
+    {
+     "w": "small",
+     "start": 59.33,
+     "end": 59.63
+    },
+    {
+     "w": "voice",
+     "start": 59.63,
+     "end": 59.93
+    },
+    {
+     "w": "asks:",
+     "start": 59.93,
+     "end": 60.35
+    },
+    {
+     "w": "*what",
+     "start": 60.85,
+     "end": 61.07
+    },
+    {
+     "w": "comes",
+     "start": 61.07,
+     "end": 61.33
+    },
+    {
+     "w": "after",
+     "start": 61.33,
+     "end": 61.67
+    },
+    {
+     "w": "two?*",
+     "start": 61.67,
+     "end": 61.85
+    }
+   ]
+  },
+  {
+   "scene": "s11",
+   "text": "If I don't answer, the fire dies and they come down the chimney. So I opened my mouth to say it, and *I couldn't.*",
+   "voice": "n",
+   "start": 63.0,
+   "end": 69.22,
+   "words": [
+    {
+     "w": "If",
+     "start": 63.0,
+     "end": 63.09
+    },
+    {
+     "w": "I",
+     "start": 63.09,
+     "end": 63.23
+    },
+    {
+     "w": "don't",
+     "start": 63.23,
+     "end": 63.37
+    },
+    {
+     "w": "answer,",
+     "start": 63.37,
+     "end": 63.81
+    },
+    {
+     "w": "the",
+     "start": 64.05,
+     "end": 64.11
+    },
+    {
+     "w": "fire",
+     "start": 64.11,
+     "end": 64.45
+    },
+    {
+     "w": "dies",
+     "start": 64.45,
+     "end": 64.79
+    },
+    {
+     "w": "and",
+     "start": 64.79,
+     "end": 65.07
+    },
+    {
+     "w": "they",
+     "start": 65.07,
+     "end": 65.19
+    },
+    {
+     "w": "come",
+     "start": 65.19,
+     "end": 65.37
+    },
+    {
+     "w": "down",
+     "start": 65.37,
+     "end": 65.57
+    },
+    {
+     "w": "the",
+     "start": 65.57,
+     "end": 65.73
+    },
+    {
+     "w": "chimney.",
+     "start": 65.73,
+     "end": 66.11
+    },
+    {
+     "w": "So",
+     "start": 66.53,
+     "end": 66.75
+    },
+    {
+     "w": "I",
+     "start": 66.75,
+     "end": 66.85
+    },
+    {
+     "w": "opened",
+     "start": 66.85,
+     "end": 67.13
+    },
+    {
+     "w": "my",
+     "start": 67.13,
+     "end": 67.33
+    },
+    {
+     "w": "mouth",
+     "start": 67.33,
+     "end": 67.53
+    },
+    {
+     "w": "to",
+     "start": 67.53,
+     "end": 67.77
+    },
+    {
+     "w": "say",
+     "start": 67.77,
+     "end": 68.01
+    },
+    {
+     "w": "it,",
+     "start": 68.01,
+     "end": 68.21
+    },
+    {
+     "w": "and",
+     "start": 68.49,
+     "end": 68.69
+    },
+    {
+     "w": "*I",
+     "start": 68.69,
+     "end": 68.83
+    },
+    {
+     "w": "couldn't.*",
+     "start": 68.83,
+     "end": 69.21
+    }
+   ]
+  },
+  {
+   "scene": "s12",
+   "text": "I tried again. *One. Two.* One. Two. The word just isn't *there.*",
+   "voice": "n",
+   "start": 69.83,
+   "end": 75.94,
+   "words": [
+    {
+     "w": "I",
+     "start": 69.83,
+     "end": 69.91
+    },
+    {
+     "w": "tried",
+     "start": 69.91,
+     "end": 70.11
+    },
+    {
+     "w": "again.",
+     "start": 70.11,
+     "end": 70.47
+    },
+    {
+     "w": "*One.",
+     "start": 71.13,
+     "end": 71.47
+    },
+    {
+     "w": "Two.*",
+     "start": 71.85,
+     "end": 72.27
+    },
+    {
+     "w": "One.",
+     "start": 72.69,
+     "end": 73.09
+    },
+    {
+     "w": "Two.",
+     "start": 73.53,
+     "end": 73.79
+    },
+    {
+     "w": "The",
+     "start": 74.39,
+     "end": 74.61
+    },
+    {
+     "w": "word",
+     "start": 74.61,
+     "end": 74.89
+    },
+    {
+     "w": "just",
+     "start": 74.89,
+     "end": 75.19
+    },
+    {
+     "w": "isn't",
+     "start": 75.19,
+     "end": 75.57
+    },
+    {
+     "w": "*there.*",
+     "start": 75.57,
+     "end": 75.93
+    }
+   ]
+  },
+  {
+   "scene": "s13",
+   "text": "Upstairs, Yiayia says quietly: *I never told you. You were born on Christmas Day.*",
+   "voice": "n",
+   "start": 76.64,
+   "end": 82.11,
+   "words": [
+    {
+     "w": "Upstairs,",
+     "start": 76.65,
+     "end": 77.17
+    },
+    {
+     "w": "Yiayia",
+     "start": 77.43,
+     "end": 77.48
+    },
+    {
+     "w": "says",
+     "start": 77.69,
+     "end": 77.95
+    },
+    {
+     "w": "quietly:",
+     "start": 77.95,
+     "end": 78.37
+    },
+    {
+     "w": "*I",
+     "start": 78.97,
+     "end": 79.21
+    },
+    {
+     "w": "never",
+     "start": 79.21,
+     "end": 79.43
+    },
+    {
+     "w": "told",
+     "start": 79.43,
+     "end": 79.71
+    },
+    {
+     "w": "you.",
+     "start": 79.71,
+     "end": 80.01
+    },
+    {
+     "w": "You",
+     "start": 80.45,
+     "end": 80.67
+    },
+    {
+     "w": "were",
+     "start": 80.67,
+     "end": 80.81
+    },
+    {
+     "w": "born",
+     "start": 80.81,
+     "end": 81.15
+    },
+    {
+     "w": "on",
+     "start": 81.15,
+     "end": 81.35
+    },
+    {
+     "w": "Christmas",
+     "start": 81.35,
+     "end": 81.67
+    },
+    {
+     "w": "Day.*",
+     "start": 81.67,
+     "end": 82.11
+    }
+   ]
+  },
+  {
+   "scene": "s14",
+   "text": "The voice at the door giggles: *come count with us.* The colander was never for them. It was *for me.*",
+   "voice": "n",
+   "start": 82.97,
+   "end": 89.12,
+   "words": [
+    {
+     "w": "The",
+     "start": 82.97,
+     "end": 83.05
+    },
+    {
+     "w": "voice",
+     "start": 83.05,
+     "end": 83.31
+    },
+    {
+     "w": "at",
+     "start": 83.31,
+     "end": 83.49
+    },
+    {
+     "w": "the",
+     "start": 83.49,
+     "end": 83.61
+    },
+    {
+     "w": "door",
+     "start": 83.61,
+     "end": 83.87
+    },
+    {
+     "w": "giggles:",
+     "start": 83.87,
+     "end": 84.41
+    },
+    {
+     "w": "*come",
+     "start": 84.85,
+     "end": 85.01
+    },
+    {
+     "w": "count",
+     "start": 85.01,
+     "end": 85.29
+    },
+    {
+     "w": "with",
+     "start": 85.29,
+     "end": 85.49
+    },
+    {
+     "w": "us.*",
+     "start": 85.49,
+     "end": 85.83
+    },
+    {
+     "w": "The",
+     "start": 86.33,
+     "end": 86.53
+    },
+    {
+     "w": "colander",
+     "start": 86.53,
+     "end": 86.97
+    },
+    {
+     "w": "was",
+     "start": 86.97,
+     "end": 87.17
+    },
+    {
+     "w": "never",
+     "start": 87.17,
+     "end": 87.47
+    },
+    {
+     "w": "for",
+     "start": 87.47,
+     "end": 87.73
+    },
+    {
+     "w": "them.",
+     "start": 87.73,
+     "end": 87.99
+    },
+    {
+     "w": "It",
+     "start": 88.31,
+     "end": 88.55
+    },
+    {
+     "w": "was",
+     "start": 88.55,
+     "end": 88.67
+    },
+    {
+     "w": "*for",
+     "start": 88.67,
+     "end": 88.85
+    },
+    {
+     "w": "me.*",
+     "start": 88.85,
+     "end": 89.12
+    }
+   ]
+  },
+  {
+   "scene": "s15",
+   "text": "Do I open the door, or keep counting?",
+   "voice": "n",
+   "start": 89.91,
+   "end": 91.88,
+   "words": [
+    {
+     "w": "Do",
+     "start": 89.91,
+     "end": 89.99
+    },
+    {
+     "w": "I",
+     "start": 89.99,
+     "end": 90.15
+    },
+    {
+     "w": "open",
+     "start": 90.15,
+     "end": 90.37
+    },
+    {
+     "w": "the",
+     "start": 90.37,
+     "end": 90.59
+    },
+    {
+     "w": "door,",
+     "start": 90.59,
+     "end": 90.87
+    },
+    {
+     "w": "or",
+     "start": 90.87,
+     "end": 91.33
+    },
+    {
+     "w": "keep",
+     "start": 91.33,
+     "end": 91.51
+    },
+    {
+     "w": "counting?",
+     "start": 91.51,
+     "end": 91.88
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "s1",
+   "start": 0,
+   "end": 10.66
+  },
+  {
+   "id": "s2",
+   "start": 10.71,
+   "end": 16.22
+  },
+  {
+   "id": "s3",
+   "start": 16.27,
+   "end": 18.88
+  },
+  {
+   "id": "s4",
+   "start": 18.93,
+   "end": 26.32
+  },
+  {
+   "id": "s5",
+   "start": 26.37,
+   "end": 33.32
+  },
+  {
+   "id": "s6",
+   "start": 33.37,
+   "end": 42.31
+  },
+  {
+   "id": "s7",
+   "start": 42.36,
+   "end": 46.74
+  },
+  {
+   "id": "s8",
+   "start": 46.79,
+   "end": 51.65
+  },
+  {
+   "id": "s9",
+   "start": 51.7,
+   "end": 56.91
+  },
+  {
+   "id": "s10",
+   "start": 56.96,
+   "end": 62.95
+  },
+  {
+   "id": "s11",
+   "start": 63.0,
+   "end": 69.78
+  },
+  {
+   "id": "s12",
+   "start": 69.83,
+   "end": 76.59
+  },
+  {
+   "id": "s13",
+   "start": 76.64,
+   "end": 82.92
+  },
+  {
+   "id": "s14",
+   "start": 82.97,
+   "end": 89.86
+  },
+  {
+   "id": "s15",
+   "start": 89.91,
+   "end": 95.88
+  }
+ ]
+}
